@@ -1,13 +1,18 @@
 # robots.txt for ajhtechnology.digital
-# Welcome to our site, search engines and AI answer engines.
+# Search engines and AI answer engines (ChatGPT, Claude, Perplexity,
+# Google AI Overviews) are all welcome to read this site.
 
 User-agent: *
 Allow: /
+Disallow: /thanks$
 Disallow: /thanks.html
+Disallow: /audit-thanks$
 Disallow: /audit-thanks.html
+Disallow: /ai$
 Disallow: /ai.html
+Disallow: /workshop$
 Disallow: /workshop.html
+Disallow: /app$
 Disallow: /app.html
 
-# Explicit allow for major AI answer engines
-# We want ChatGPT, Claude, Perpl
+Sitemap: https://ajhtechnology.digital/sitemap.xml
