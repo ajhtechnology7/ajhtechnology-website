@@ -17,151 +17,151 @@
       q: "What does AJH Technology do?",
       kw: ["what", "do", "about", "agency", "company", "ajh", "business", "service", "services"],
       a: "AJH Technology is a one-person web design, brand and video business in Suffolk, run by Harlyn Palmer. It builds websites for small businesses on monthly plans, makes short-form and studio-style videos, and works as a monthly marketing partner for bigger clients. Registered in 2024, trading since 2026, based at Creeting St Mary.",
-      links: [{ text: "About AJH", url: "about.html" }, { text: "Services", url: "services.html" }]
+      links: [{ text: "About AJH", url: "/about" }, { text: "Services", url: "/services" }]
     },
     {
       q: "Who runs AJH Technology?",
       kw: ["who", "runs", "owns", "founder", "founded", "harlyn", "palmer", "boss", "director"],
       a: "Harlyn Palmer runs AJH on his own, so you always speak to the person doing the work. He is also a first-team player at Needham Market FC, after seven years in the Ipswich Town academy.",
-      links: [{ text: "Harlyn's story", url: "about.html" }]
+      links: [{ text: "Harlyn's story", url: "/about" }]
     },
     {
       q: "How much does a website cost?",
       kw: ["how", "much", "cost", "price", "pricing", "expensive", "cheap", "budget", "package", "packages"],
       a: "Three packages, all on a 12-month minimum, with the build, hosting and monthly changes included: Starter £250/month (nothing upfront), Business £500/month (nothing upfront), Bookings & Members quoted to your setup. Whole marketing partnerships are priced on what you need.",
-      links: [{ text: "Full pricing", url: "pricing.html" }, { text: "Book a call", url: "contact.html" }]
+      links: [{ text: "Full pricing", url: "/pricing" }, { text: "Book a call", url: "/contact" }]
     },
     {
       q: "How long does a website take?",
       kw: ["how", "long", "take", "timeline", "timescale", "when", "delivery", "deadline", "live"],
       a: "It depends on the size of the job. You get a delivery date in writing before anything starts, and if you have a real deadline, tell Harlyn on the first call so the plan works back from it.",
-      links: [{ text: "Our approach", url: "work.html" }]
+      links: [{ text: "Our approach", url: "/work" }]
     },
     {
       q: "What is in the Starter package?",
       kw: ["starter", "launch", "small", "basic", "entry", "single", "page", "75"],
-      a: "Starter is £250/month with nothing upfront (12-month minimum). A single-page site or up to 5 pages, enquiry form, hosting, SSL, security updates, set-up on Google with visitor stats, and 20 minutes of changes a month. Example: Eastrada Facilities.",
-      links: [{ text: "Pricing", url: "pricing.html" }, { text: "Eastrada case study", url: "case-study-eastrada.html" }]
+      a: "Starter is £250/month with nothing upfront (12-month minimum). One strong page or a small site, an enquiry form and your Google Maps listing set up. Then every month: up to 2 updates, a Google Maps post, a short note on visitors and enquiries, hosting and security. Example: Eastrada Facilities.",
+      links: [{ text: "Pricing", url: "/pricing" }, { text: "Eastrada case study", url: "/case-study-eastrada" }]
     },
     {
       q: "What is in the Business package?",
       kw: ["business", "grow", "middle", "popular", "growth", "sme", "175"],
-      a: "Business is £500/month with nothing upfront (12-month minimum). Everything in Starter plus up to 15 pages, a brand refresh, set-up for Google and AI assistants, Google Business Profile set-up and 45 minutes of changes a month. Example: Wall2Wall Group.",
-      links: [{ text: "Pricing", url: "pricing.html" }, { text: "Wall2Wall case study", url: "case-study-wall2wall.html" }]
+      a: "Business is £500/month with nothing upfront (12-month minimum). Everything in Starter plus a page for each service, a projects section and a brand refresh. Then every month: up to 5 updates, a finished job written up and added to the site, a ready-to-post social post, two Google Maps posts and a note on visitors and enquiries, with a review call every three months. Example: Wall2Wall Group.",
+      links: [{ text: "Pricing", url: "/pricing" }, { text: "Wall2Wall case study", url: "/case-study-wall2wall" }]
     },
     {
       q: "What is in the Bookings & Members package?",
       kw: ["bookings", "members", "venue", "club", "platform", "flagship", "full", "premium", "big", "booking", "system", "accounts", "350", "300"],
       a: "Bookings & Members is quoted to your setup (12-month minimum). For venues, clubs and hire businesses: an online booking calendar with live availability, customer accounts, a booking dashboard and links to your ticket or shop provider. Fixed price in writing before anything starts. Example: Needham Market FC.",
-      links: [{ text: "Pricing", url: "pricing.html" }, { text: "Needham FC case study", url: "case-study-needham-market-fc.html" }]
+      links: [{ text: "Pricing", url: "/pricing" }, { text: "Needham FC case study", url: "/case-study-needham-market-fc" }]
     },
     {
       q: "Do you do bigger, ongoing work?",
       kw: ["bespoke", "custom", "partnership", "partner", "marketing", "fractional", "enterprise", "retainer", "ongoing", "upstream", "totalix"],
       a: "Yes. For clients who need a whole marketing function, AJH works as a monthly partner, priced on what's needed. Example: Upstream Works, where that meant a rebuilt website, a refreshed brand and a product launch film, all live on 14 October 2026.",
-      links: [{ text: "Upstream Works case study", url: "case-study-upstream-works.html" }, { text: "Get in touch", url: "contact.html" }]
+      links: [{ text: "Upstream Works case study", url: "/case-study-upstream-works" }, { text: "Get in touch", url: "/contact" }]
     },
     {
       q: "Do you make videos?",
       kw: ["video", "animation", "film", "shoot", "reel", "social", "linkedin", "campaign", "day", "life", "endava", "promo", "clip", "studio"],
       a: "Yes. Short-form videos from £300, studio-style films from £750, or monthly video from £400/month. Editing and captions are always included. Examples: the Upstream Works × Endava Day in the Life and the Totalix launch film.",
-      links: [{ text: "Video & studio", url: "studio.html" }, { text: "Upstream × Endava", url: "case-study-upstream-endava.html" }]
+      links: [{ text: "Video & studio", url: "/studio" }, { text: "Upstream × Endava", url: "/case-study-upstream-endava" }]
     },
     {
       q: "Where is AJH based?",
       kw: ["where", "based", "location", "address", "office", "suffolk", "needham", "creeting"],
       a: "The Office, Grange Farm, All Saints Road, Creeting St Mary, Suffolk, IP6 8NG — just outside Needham Market. Most clients are in Suffolk, but work can be done remotely too.",
-      links: [{ text: "Contact", url: "contact.html" }]
+      links: [{ text: "Contact", url: "/contact" }]
     },
     {
       q: "What areas do you serve?",
       kw: ["areas", "serve", "coverage", "region", "ipswich", "stowmarket", "bury", "sudbury", "woodbridge", "felixstowe", "diss", "norwich", "norfolk", "essex", "east", "anglia"],
       a: "Mainly Suffolk — Ipswich, Stowmarket, Needham Market, Bury St Edmunds and the towns around them — and remote work anywhere in the UK.",
-      links: [{ text: "Ipswich", url: "web-design-ipswich.html" }, { text: "Stowmarket", url: "web-design-stowmarket.html" }, { text: "Bury St Edmunds", url: "web-design-bury-st-edmunds.html" }]
+      links: [{ text: "Ipswich", url: "/web-design-ipswich" }, { text: "Stowmarket", url: "/web-design-stowmarket" }, { text: "Bury St Edmunds", url: "/web-design-bury-st-edmunds" }]
     },
     {
       q: "Who have you worked with?",
       kw: ["who", "clients", "worked", "work", "case", "studies", "portfolio", "projects", "customers", "examples", "references"],
       a: "Upstream Works (website rebuild, brand and launch film as a monthly marketing partner), Wall2Wall Group (brand, website and print), Eastrada Facilities (single-page website and ongoing care) and Needham Market FC (brand refresh, club website and booking-request system, built as a volunteer). Plus a Day in the Life video for Upstream Works × Endava.",
-      links: [{ text: "All recent work", url: "recent-work.html" }, { text: "Upstream Works", url: "case-study-upstream-works.html" }, { text: "Needham FC", url: "case-study-needham-market-fc.html" }, { text: "Eastrada", url: "case-study-eastrada.html" }, { text: "Wall2Wall", url: "case-study-wall2wall.html" }]
+      links: [{ text: "All recent work", url: "/recent-work" }, { text: "Upstream Works", url: "/case-study-upstream-works" }, { text: "Needham FC", url: "/case-study-needham-market-fc" }, { text: "Eastrada", url: "/case-study-eastrada" }, { text: "Wall2Wall", url: "/case-study-wall2wall" }]
     },
     {
       q: "What tech do you use?",
       kw: ["tech", "technology", "stack", "code", "build", "built", "framework", "wordpress", "html", "css", "javascript", "netlify", "github", "database", "ai"],
       a: "Mostly static, hand-built HTML and CSS sites hosted on Netlify and deployed from GitHub, which keeps them quick and simple to look after. Every site includes structured data for Google and AI assistants.",
-      links: [{ text: "Approach", url: "work.html" }]
+      links: [{ text: "Approach", url: "/work" }]
     },
     {
       q: "How does AJH approach SEO?",
       kw: ["seo", "search", "google", "ranking", "indexing", "organic", "traffic"],
       a: "Every site gets the basics done properly: clean page structure, page titles and descriptions, structured data, an XML sitemap and Google Search Console set up so you can see who's finding you. Business and Bookings & Members also get Google Business Profile set-up.",
-      links: [{ text: "AEO explained", url: "insights-aeo-for-suffolk-businesses.html" }]
+      links: [{ text: "AEO explained", url: "/insights-aeo-for-suffolk-businesses" }]
     },
     {
       q: "What is AEO?",
       kw: ["aeo", "answer", "engine", "chatgpt", "perplexity", "llm", "assistant"],
       a: "AEO (Answer Engine Optimisation) means writing and structuring your site so AI assistants like ChatGPT and Google's AI Overviews can understand your business and are more likely to mention it. Nobody can guarantee an AI will name you, but clear answers and structured data give you the best chance.",
-      links: [{ text: "AEO explained", url: "insights-aeo-for-suffolk-businesses.html" }]
+      links: [{ text: "AEO explained", url: "/insights-aeo-for-suffolk-businesses" }]
     },
     {
       q: "What's included each month?",
       kw: ["ongoing", "management", "managed", "maintenance", "monthly", "after", "care", "included"],
-      a: "Every package's monthly fee covers the build, hosting, SSL, security updates and a set amount of changes each month: 20 minutes on Starter, 45 on Business, 1 hour on Bookings & Members. Extra changes are £60/hour, quoted before any work starts.",
-      links: [{ text: "Pricing", url: "pricing.html" }]
+      a: "Every package's monthly fee covers the build, hosting, SSL, security updates and a set amount of changes each month: up to 2 updates on Starter, 5 on Business, 8 on Bookings & Members. Extra changes are £60/hour, quoted before any work starts.",
+      links: [{ text: "Pricing", url: "/pricing" }]
     },
     {
       q: "What kind of support do you offer?",
       kw: ["support", "help", "response", "urgent", "emergency", "broken", "down"],
       a: "Email or call Harlyn directly on 07488 286207. If something is broken, like the site being down or a form not working, it gets fixed first.",
-      links: [{ text: "Contact", url: "contact.html" }]
+      links: [{ text: "Contact", url: "/contact" }]
     },
     {
       q: "Do you offer brand identity work?",
       kw: ["brand", "branding", "identity", "logo", "colours", "colors", "typography", "visual", "design"],
       a: "Yes. A brand refresh is included in the Business package, and a full identity can be quoted on its own. Examples: the Wall2Wall brand and the Upstream Works brand pack.",
-      links: [{ text: "Brand service", url: "brand.html" }, { text: "Wall2Wall case study", url: "case-study-wall2wall.html" }]
+      links: [{ text: "Brand service", url: "/brand" }, { text: "Wall2Wall case study", url: "/case-study-wall2wall" }]
     },
     {
       q: "Do you work with tradespeople?",
       kw: ["trade", "trades", "tradespeople", "plumber", "plumbers", "electrician", "electricians", "builder", "builders", "plasterer", "plasterers", "chas", "accredited"],
       a: "Yes. Wall2Wall (plasterers) and Eastrada (commercial cleaning and facilities) are both trade businesses. Trade sites usually put accreditations, real job photos and an easy quote form front and centre.",
-      links: [{ text: "Wall2Wall case study", url: "case-study-wall2wall.html" }, { text: "Eastrada case study", url: "case-study-eastrada.html" }]
+      links: [{ text: "Wall2Wall case study", url: "/case-study-wall2wall" }, { text: "Eastrada case study", url: "/case-study-eastrada" }]
     },
     {
       q: "What is the delivery process?",
       kw: ["process", "delivery", "phases", "stages", "steps", "work", "workflow", "method", "methodology"],
       a: "Plan (a call and a written brief), design, build, then launch with Google set-up — and the ongoing monthly care after that. You see the site working on your phone before it goes live.",
-      links: [{ text: "Approach", url: "work.html" }]
+      links: [{ text: "Approach", url: "/work" }]
     },
     {
       q: "What happens after the 12-month minimum?",
       kw: ["12", "month", "minimum", "contract", "end", "cancel", "termination", "terminate", "notice", "own", "ownership"],
       a: "After 12 months the plan rolls on monthly, and you can cancel with one month's notice. The website is yours once the 12-month term is complete; if you want to leave earlier, you can pay the rest of the term and take it with you.",
-      links: [{ text: "Pricing FAQ", url: "pricing.html" }, { text: "Terms", url: "terms.html" }]
+      links: [{ text: "Pricing FAQ", url: "/pricing" }, { text: "Terms", url: "/terms" }]
     },
     {
       q: "Are you GDPR-compliant?",
       kw: ["gdpr", "privacy", "data", "compliance", "compliant", "legal", "lawful"],
       a: "AJH sites include a privacy notice, cookie information and contact forms that only collect what's needed. If your business has specific data requirements, raise them on the first call so they're built in.",
-      links: [{ text: "Privacy notice", url: "privacy.html" }]
+      links: [{ text: "Privacy notice", url: "/privacy" }]
     },
     {
       q: "Do you offer a free website check?",
       kw: ["free", "audit", "review", "check", "analysis", "assessment"],
       a: "Yes. Send your website through the free website check form and Harlyn will look it over and come back with the main things worth fixing.",
-      links: [{ text: "Free website check", url: "audit.html" }]
+      links: [{ text: "Free website check", url: "/audit" }]
     },
     {
       q: "How do I get started?",
       kw: ["start", "started", "begin", "book", "call", "contact", "reach", "talk", "chat", "meet", "first"],
       a: "Book a free 20-minute call on the contact page or ring Harlyn on 07488 286207. You'll talk about your business and what you need, then get the scope and price in writing. No obligation.",
-      links: [{ text: "Book a call", url: "contact.html" }, { text: "Call 07488 286207", url: "tel:+447488286207" }]
+      links: [{ text: "Book a call", url: "/contact" }, { text: "Call 07488 286207", url: "tel:+447488286207" }]
     },
     {
       q: "Do you build websites for football clubs?",
       kw: ["football", "sport", "club", "sports", "team", "league", "fixtures", "needham"],
       a: "Yes. Harlyn built the Needham Market FC website for his own club as a volunteer: a brand refresh, a club website and an online booking-request system for the pitch and venue, with tickets and the shop linking to the club's ticketing provider.",
-      links: [{ text: "Needham FC case study", url: "case-study-needham-market-fc.html" }]
+      links: [{ text: "Needham FC case study", url: "/case-study-needham-market-fc" }]
     }
   ];
 

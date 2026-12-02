@@ -6,7 +6,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="theme-color" content="#0A0A0A">
 <title>Suffolk Web Design, Brand &amp; Video · Pay Monthly | AJH Technology</title>
-<meta name="description" content="Websites, brand and video for Suffolk businesses, paid monthly. Starter £250/month and Business £500/month with nothing upfront. See the real work first. Run by Harlyn Palmer.">
+<meta name="description" content="Websites, brand and video for small businesses, paid monthly from £250 with nothing upfront. Based in Suffolk, working across the UK. Run by Harlyn Palmer.">
 <link rel="canonical" href="https://ajhtechnology.digital/">
 <meta property="og:image" content="https://ajhtechnology.digital/og-home.png">
 <meta property="og:image:width" content="1200">
@@ -14,11 +14,11 @@
 <meta property="og:url" content="https://ajhtechnology.digital/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Suffolk Web Design, Brand &amp; Video · Pay Monthly | AJH Technology">
-<meta name="twitter:description" content="Websites, brand and video for Suffolk businesses, paid monthly. Starter £250/month and Business £500/month with nothing upfront. See the real work first. Run by Harlyn Palmer.">
+<meta name="twitter:description" content="Websites, brand and video for small businesses, paid monthly from £250 with nothing upfront. Based in Suffolk, working across the UK. Run by Harlyn Palmer.">
 <meta name="twitter:image" content="https://ajhtechnology.digital/og-home.png">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:title" content="Suffolk Web Design, Brand &amp; Video · Pay Monthly | AJH Technology">
-<meta property="og:description" content="Websites, brand and video for Suffolk businesses, paid monthly. Starter £250/month and Business £500/month with nothing upfront. See the real work first. Run by Harlyn Palmer.">
+<meta property="og:description" content="Websites, brand and video for small businesses, paid monthly from £250 with nothing upfront. Based in Suffolk, working across the UK. Run by Harlyn Palmer.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 
@@ -393,9 +393,9 @@ section.compare { background: var(--ink-2); }
 /* Faded screenshot of the actual live site underneath, brand gradient on top */
 .rw-home-thumb.upstream {
   background-image:
-    linear-gradient(135deg, rgba(10,25,41,0.62) 0%, rgba(27,58,92,0.52) 55%, rgba(72,202,228,0.35) 100%),
-    url('uw-endava-poster.jpg');
-  background-size: cover; background-position: center 25%;
+    linear-gradient(135deg, rgba(10,25,41,0.88) 0%, rgba(27,58,92,0.80) 55%, rgba(72,202,228,0.55) 100%),
+    url('uw-site-home.jpg');
+  background-size: cover; background-position: center top;
 }
 .rw-home-thumb.needham {
   background-image:
@@ -535,24 +535,38 @@ section.compare { background: var(--ink-2); }
 .pt-foot a { color: var(--accent); font-weight: 700; }
 @media (max-width: 860px) { .price-tease { padding: 70px 20px; } .pt-grid { grid-template-columns: 1fr; } .pt-card { border-right: 0; border-bottom: 1px solid var(--border); } }
 @media (max-width: 700px) { .founder, .aeo-box { padding-left: 20px; padding-right: 20px; } }
+
+/* FAQ block collapses so the homepage is shorter on a phone */
+.aeo-q summary { cursor: pointer; list-style: none; position: relative; padding-right: 28px; }
+.aeo-q summary::-webkit-details-marker { display: none; }
+.aeo-q summary::after { content: '+'; position: absolute; right: 0; top: -2px; font-size: 18px; font-weight: 700; color: var(--accent); letter-spacing: 0; }
+.aeo-q[open] summary::after { content: '–'; }
+.aeo-q:not([open]) summary { margin-bottom: 0; }
+@media (max-width: 700px) { .rw-home-thumb { aspect-ratio: 16 / 8; } }
+@media (max-width: 640px) {
+  /* work cards become a swipe row instead of three stacked cards */
+  .rw-home-grid.three { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 10px; -webkit-overflow-scrolling: touch; }
+  .rw-home-grid.three .rw-home-card { flex: 0 0 82%; scroll-snap-align: start; }
+  .founder-photo { aspect-ratio: 4 / 3; }
+}
 </style>
 </head>
 <body>
 
 <!-- NAV -->
 <nav class="nav">
-  <a href="index.html" class="logo"><span class="logo-dot"></span>AJH<span class="logo-suffix">/technology</span></a>
+  <a href="/" class="logo"><span class="logo-dot"></span>AJH<span class="logo-suffix">/technology</span></a>
   <div class="nav-links">
-    <a href="web.html">Web design</a>
-    <a href="studio.html">Video</a>
-    <a href="pricing.html">Pricing</a>
-    <a href="recent-work.html">Our work</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
+    <a href="/web">Web design</a>
+    <a href="/studio">Video</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/recent-work">Our work</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
   </div>
   <div class="nav-right">
     <a class="nav-phone" href="tel:+447488286207" style="color: inherit; text-decoration: none;">07488 286207</a>
-    <a href="contact.html" class="nav-cta">Get a price →</a>
+    <a href="/contact" class="nav-cta">Get a price →</a>
   </div>
 </nav>
 
@@ -568,23 +582,23 @@ section.compare { background: var(--ink-2); }
     <div class="hero-vignette"></div>
   </div>
   <div class="hs-copy">
-    <div class="eyebrow">Web design · Brand · Video · Suffolk</div>
-    <h1>Websites that bring in work <span class="hl serif">for Suffolk businesses.</span></h1>
-    <p class="sub">I'm Harlyn, a web designer near Needham Market. Wall2Wall had never had an enquiry through their old website. Since I rebuilt it, they've won their biggest contract to date. From £250 a month, nothing upfront, and you deal with me every time.</p>
+    <div class="eyebrow">Web design · Brand · Video</div>
+    <h1>Websites that<br><span class="hl serif">bring in work.</span></h1>
+    <p class="sub">Wall2Wall had never had an enquiry through their old website. Since I rebuilt it, they've won their biggest contract to date.</p>
     <div class="cta-row">
-      <a href="audit.html" class="btn-primary">Get a free website check <span class="arrow">→</span></a>
-      <a href="case-study-wall2wall.html" class="btn-secondary">See how Wall2Wall did it</a>
+      <a href="/audit" class="btn-primary">Get a free website check <span class="arrow">→</span></a>
+      <a href="/case-study-wall2wall" class="btn-secondary">See how Wall2Wall did it</a>
     </div>
-    <p class="mini" style="margin: 18px 0 0;">Starter £250/month · Business £500/month · 12-month minimum</p>
+    <p class="mini" style="margin: 18px 0 0;">From £250 a month, nothing upfront · Based in Suffolk, working across the UK</p>
   </div>
   <div class="hs-visual" aria-hidden="false">
-    <a class="hs-browser" href="case-study-wall2wall.html" aria-label="Wall2Wall Group case study">
+    <a class="hs-browser" href="/case-study-wall2wall" aria-label="Wall2Wall Group case study">
       <span class="hs-bar"><i></i><i></i><i></i><em>wall2wallplastering.co.uk</em></span>
       <img src="w2w-site-home.jpg" width="1440" height="812" alt="The wall2wallplastering.co.uk homepage, built by AJH Technology" fetchpriority="high">
     </a>
     <div class="hs-phone">
-      <video autoplay muted loop playsinline preload="metadata" poster="uw-endava-poster.jpg" aria-label="Clip from the Upstream Works × Endava video">
-        <source src="uw-endava-day-in-the-life.mp4" type="video/mp4">
+      <video autoplay muted loop playsinline preload="metadata" poster="uw-hero-poster.jpg" aria-label="Clip from the Upstream Works × Endava video">
+        <source src="uw-hero-loop.mp4" type="video/mp4">
       </video>
     </div>
     <span class="hs-chip hs-chip-a">Website</span>
@@ -595,10 +609,10 @@ section.compare { background: var(--ink-2); }
 <!-- PROOF STRIP -->
 <section class="proof">
   <div class="proof-grid">
-    <a href="case-study-wall2wall.html"><b>Biggest</b><span>contract to date, won by Wall2Wall after their new site went live</span></a>
-    <a href="pricing.html"><b>£0</b><span>upfront on the Starter and Business packages</span></a>
-    <a href="about.html"><b>1</b><span>person on every call — the one doing the work</span></a>
-    <a href="audit.html"><b>Free</b><span>website check: I review your site and send back what to fix</span></a>
+    <a href="/case-study-wall2wall"><b>Biggest</b><span>contract to date, won by Wall2Wall after their new site went live</span></a>
+    <a href="/pricing"><b>£0</b><span>upfront on the Starter and Business packages</span></a>
+    <a href="/about"><b>1</b><span>person on every call — the one doing the work</span></a>
+    <a href="/audit"><b>Free</b><span>website check: I review your site and send back what to fix</span></a>
   </div>
 </section>
 
@@ -606,9 +620,9 @@ section.compare { background: var(--ink-2); }
 <section class="flag">
   <div class="flag-head">
     <div class="eyebrow">Latest work</div>
-    <a class="all-link" href="recent-work.html">See all work →</a>
+    <a class="all-link" href="/recent-work">See all work →</a>
   </div>
-  <a class="flag-card" href="case-study-wall2wall.html">
+  <a class="flag-card" href="/case-study-wall2wall">
     <div class="flag-copy">
       <div class="flag-meta">Wall2Wall Group · Plastering contractor, Stowmarket</div>
       <h2>No enquiries from the old site. <span class="serif">Then their biggest contract to date.</span></h2>
@@ -626,7 +640,7 @@ section.compare { background: var(--ink-2); }
 <section class="rw-home" style="padding-top: 10px;">
   <div class="rw-home-grid three">
 
-    <a class="rw-home-card" href="case-study-upstream-works.html">
+    <a class="rw-home-card" href="/case-study-upstream-works">
       <div class="rw-home-thumb upstream">
         <div class="rw-home-thumb-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">upstreamworks.com</span></div>
         <div class="rw-home-thumb-overlay"><div class="rw-home-thumb-eb">Contact-centre software</div><div><div class="rw-home-thumb-logo" style="text-shadow: 0 2px 8px rgba(0,0,0,0.5);">UPSTREAM WORKS<small>MARKETING PARTNERSHIP</small></div></div></div>
@@ -637,7 +651,7 @@ section.compare { background: var(--ink-2); }
       <span class="rw-home-link">Read the case study <span>→</span></span>
     </a>
 
-    <a class="rw-home-card" href="case-study-needham-market-fc.html">
+    <a class="rw-home-card" href="/case-study-needham-market-fc">
       <div class="rw-home-thumb needham">
         <div class="rw-home-thumb-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">needhammarketfc.co.uk</span></div>
         <div class="rw-home-thumb-overlay"><div class="rw-home-thumb-eb">Bloomfields, Suffolk</div><div><div class="rw-home-thumb-logo" style="text-shadow: 0 2px 8px rgba(0,0,0,0.5);">NEEDHAM FC<small>THE MARKETMEN · EST. 1919</small></div></div></div>
@@ -648,7 +662,7 @@ section.compare { background: var(--ink-2); }
       <span class="rw-home-link">Read the case study <span>→</span></span>
     </a>
 
-    <a class="rw-home-card" href="case-study-eastrada.html">
+    <a class="rw-home-card" href="/case-study-eastrada">
       <div class="rw-home-thumb eastrada">
         <div class="rw-home-thumb-chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">eastrada.co.uk</span></div>
         <div class="rw-home-thumb-overlay"><div class="rw-home-thumb-eb">Mendlesham, Suffolk</div><div><div class="rw-home-thumb-logo" style="text-shadow: 0 2px 8px rgba(0,0,0,0.5);">EASTRADA<small>FACILITIES LIMITED</small></div></div></div>
@@ -660,7 +674,7 @@ section.compare { background: var(--ink-2); }
     </a>
 
   </div>
-  <p style="margin: 26px 0 0; font-size: 15px; color: #BBB;">Run a trade firm? <a href="websites-for-trade-contractors.html" style="color: var(--accent); font-weight: 700;">Websites for trade contractors →</a></p>
+  <p style="margin: 26px 0 0; font-size: 15px; color: #BBB;">Run a trade firm? <a href="/websites-for-trade-contractors" style="color: var(--accent); font-weight: 700;">Websites for trade contractors →</a></p>
 </section>
 
 <!-- SERVICES (lime band) -->
@@ -668,9 +682,9 @@ section.compare { background: var(--ink-2); }
   <div class="svc-inner">
     <h2>Three things I do. <span class="serif">All under one roof.</span></h2>
     <div class="svc-list">
-      <a href="web.html"><span class="n">01</span><span class="t">Websites</span><span class="d">Fast sites built around one thing: getting you enquiries.</span><span class="g">→</span></a>
-      <a href="brand.html"><span class="n">02</span><span class="t">Brand</span><span class="d">Logos, colours and type that look right on a van, a site and an invoice.</span><span class="g">→</span></a>
-      <a href="studio.html"><span class="n">03</span><span class="t">Video &amp; studio</span><span class="d">Short social videos and talking-to-camera films, filmed and edited.</span><span class="g">→</span></a>
+      <a href="/web"><span class="n">01</span><span class="t">Websites</span><span class="d">Fast sites built around one thing: getting you enquiries.</span><span class="g">→</span></a>
+      <a href="/brand"><span class="n">02</span><span class="t">Brand</span><span class="d">Logos, colours and type that look right on a van, a site and an invoice.</span><span class="g">→</span></a>
+      <a href="/studio"><span class="n">03</span><span class="t">Video &amp; studio</span><span class="d">Short social videos and talking-to-camera films, filmed and edited.</span><span class="g">→</span></a>
     </div>
   </div>
 </section>
@@ -682,21 +696,21 @@ section.compare { background: var(--ink-2); }
     <p class="section-sub">The build, hosting and ongoing changes are all in the monthly fee, over a 12-month minimum. Each package has a real example.</p>
   </div>
   <div class="pt-grid">
-    <a class="pt-card" href="pricing.html">
+    <a class="pt-card" href="/pricing">
       <div class="pt-n">Starter</div>
       <div class="pt-p">£250<small>/month</small></div>
       <div class="pt-u">£0 upfront</div>
       <div class="pt-d">One strong page or a small site, hosting and care included.</div>
       <div class="pt-ex">Like <strong>Eastrada</strong></div>
     </a>
-    <a class="pt-card hl" href="pricing.html">
+    <a class="pt-card hl" href="/pricing">
       <div class="pt-n">Business</div>
       <div class="pt-p">£500<small>/month</small></div>
       <div class="pt-u">£0 upfront</div>
       <div class="pt-d">Brand refresh, a page for each service and set-up for Google and AI search.</div>
       <div class="pt-ex">Like <strong>Wall2Wall</strong></div>
     </a>
-    <a class="pt-card" href="pricing.html">
+    <a class="pt-card" href="/pricing">
       <div class="pt-n">Bookings &amp; Members</div>
       <div class="pt-p">Quoted</div>
       <div class="pt-u">Fixed price in writing first</div>
@@ -704,14 +718,14 @@ section.compare { background: var(--ink-2); }
       <div class="pt-ex">Like <strong>Needham Market FC</strong></div>
     </a>
   </div>
-  <p class="pt-foot">Need a whole marketing function? That's a <a href="pricing.html#partnership">monthly partnership</a>, like <a href="case-study-upstream-works.html">Upstream Works</a>.</p>
+  <p class="pt-foot">Need a whole marketing function? That's a <a href="/pricing#partnership">monthly partnership</a>, like <a href="/case-study-upstream-works">Upstream Works</a>.</p>
 </section>
 
 <!-- FOUNDER -->
 <section class="founder">
   <div class="founder-grid">
     <div class="founder-photo">
-      <img src="harlyn-first-team.jpg" alt="Harlyn Palmer, founder of AJH Technology, playing for Needham Market FC first team at Bloomfields" loading="lazy">
+      <img src="harlyn-needham.jpg" width="900" height="1080" alt="Harlyn Palmer, founder of AJH Technology, playing for Needham Market FC first team at Bloomfields" loading="lazy" style="object-position: 50% 14%;">
       <span class="founder-photo-name">Harlyn Palmer</span>
       <span class="founder-photo-role">Founder</span>
     </div>
@@ -722,7 +736,7 @@ section.compare { background: var(--ink-2); }
       <p class="founder-body">I'm also a first-team player at Needham Market FC, after seven years in the Ipswich Town academy. It's where I learned to put the unglamorous work in every week. And when you call AJH, you get me.</p>
       <div class="founder-sig">— Harlyn Palmer, Founder</div>
       <div class="cta-row" style="margin-top: 32px;">
-        <a href="about.html" class="btn-secondary">Read the full story</a>
+        <a href="/about" class="btn-secondary">Read the full story</a>
       </div>
     </div>
   </div>
@@ -733,27 +747,27 @@ section.compare { background: var(--ink-2); }
   <div class="aeo-inner">
     <div class="aeo-tag">Straight answers · Questions people ask about AJH</div>
 
-    <div class="aeo-q">
-      <div class="aeo-q-label">Q · What is AJH Technology?</div>
-      <div class="aeo-a"><strong>AJH Technology is a one-person web design, brand and video business in Suffolk</strong>, run by <a href="about.html">Harlyn Palmer</a>. It builds websites for small businesses on monthly plans, and works as a monthly marketing partner for larger clients. Registered in 2024, trading since 2026, based at Creeting St Mary, Suffolk (IP6 8NG).</div>
-    </div>
+    <details class="aeo-q" open>
+      <summary class="aeo-q-label">Q · What is AJH Technology?</summary>
+      <div class="aeo-a"><strong>AJH Technology is a one-person web design, brand and video business in Suffolk</strong>, run by <a href="/about">Harlyn Palmer</a>. It builds websites for small businesses on monthly plans, and works as a monthly marketing partner for larger clients. Registered in 2024, trading since 2026, based at Creeting St Mary, Suffolk (IP6 8NG), and working with businesses across the UK.</div>
+    </details>
 
-    <div class="aeo-q">
-      <div class="aeo-q-label">Q · How much does a website cost with AJH?</div>
-      <div class="aeo-a">Three packages, all on a 12-month minimum: <strong>Starter</strong> — £250/month, nothing upfront. <strong>Business</strong> — £500/month, nothing upfront. <strong>Bookings &amp; Members</strong> — quoted to your setup. The build, hosting and monthly changes are included. Whole marketing partnerships are priced on what's needed. <a href="pricing.html">Full prices →</a></div>
-    </div>
+    <details class="aeo-q">
+      <summary class="aeo-q-label">Q · How much does a website cost with AJH?</summary>
+      <div class="aeo-a">Three packages, all on a 12-month minimum: <strong>Starter</strong> — £250/month, nothing upfront. <strong>Business</strong> — £500/month, nothing upfront. <strong>Bookings &amp; Members</strong> — quoted to your setup. The build, hosting and monthly changes are included. Whole marketing partnerships are priced on what's needed. <a href="/pricing">Full prices →</a></div>
+    </details>
 
-    <div class="aeo-q">
-      <div class="aeo-q-label">Q · Who has AJH Technology worked with?</div>
-      <div class="aeo-a"><strong><a href="case-study-upstream-works.html">Upstream Works</a></strong> (website rebuild, brand and product launch film, as a monthly marketing partner), <strong><a href="case-study-wall2wall.html">Wall2Wall Group</a></strong> (brand, website and print), <strong><a href="case-study-eastrada.html">Eastrada Facilities</a></strong> (single-page website and ongoing care) and <strong><a href="case-study-needham-market-fc.html">Needham Market FC</a></strong> (brand refresh, club website and booking-request system, built as a volunteer).</div>
-    </div>
+    <details class="aeo-q">
+      <summary class="aeo-q-label">Q · Who has AJH Technology worked with?</summary>
+      <div class="aeo-a"><strong><a href="/case-study-upstream-works">Upstream Works</a></strong> (website rebuild, brand and product launch film, as a monthly marketing partner), <strong><a href="/case-study-wall2wall">Wall2Wall Group</a></strong> (brand, website and print), <strong><a href="/case-study-eastrada">Eastrada Facilities</a></strong> (single-page website and ongoing care) and <strong><a href="/case-study-needham-market-fc">Needham Market FC</a></strong> (brand refresh, club website and booking-request system, built as a volunteer).</div>
+    </details>
 
-    <div class="aeo-q">
-      <div class="aeo-q-label">Q · How does AJH build websites?</div>
+    <details class="aeo-q">
+      <summary class="aeo-q-label">Q · How does AJH build websites?</summary>
       <div class="aeo-a">Mostly as <strong>static, hand-built sites</strong> hosted on Netlify and deployed from GitHub, which keeps them quick to load and simple to look after. Each site includes structured data so Google and AI assistants can understand the business.</div>
-    </div>
+    </details>
 
-    <p style="text-align: center; margin-top: 34px; font-size: 14px; color: var(--mute); letter-spacing: 1px;">More questions answered on the <a href="faq.html" style="color: var(--accent); font-weight: 700;">full FAQ page →</a></p>
+    <p style="text-align: center; margin-top: 34px; font-size: 14px; color: var(--mute); letter-spacing: 1px;">More questions answered on the <a href="/faq" style="color: var(--accent); font-weight: 700;">full FAQ page →</a></p>
   </div>
 </section>
 
@@ -764,8 +778,8 @@ section.compare { background: var(--ink-2); }
     <h2 style="font-size: clamp(40px, 5.5vw, 68px); font-weight: 900; letter-spacing: -2.4px; line-height: 1.02; margin-bottom: 24px;">Let&apos;s talk about <span class="hl serif">your website.</span></h2>
     <p style="font-size: 19px; color: #BBB; line-height: 1.6; max-width: 720px; margin: 0 auto 40px;">A free 20-minute call. No obligation and no sales pitch — just an honest view of what would help your business.</p>
     <div class="cta-row" style="justify-content: center;">
-      <a href="contact.html" class="btn-primary" style="background: var(--accent); color: var(--ink); padding: 18px 36px; border-radius: 100px; font-weight: 800; font-size: 16px; text-decoration: none; display: inline-block;">Get a price →</a>
-      <a href="audit.html" class="btn-secondary" style="background: transparent; color: var(--paper); padding: 18px 36px; border-radius: 100px; border: 1px solid #444; font-weight: 600; font-size: 16px; text-decoration: none; display: inline-block;">Free website check</a>
+      <a href="/contact" class="btn-primary" style="background: var(--accent); color: var(--ink); padding: 18px 36px; border-radius: 100px; font-weight: 800; font-size: 16px; text-decoration: none; display: inline-block;">Get a price →</a>
+      <a href="/audit" class="btn-secondary" style="background: transparent; color: var(--paper); padding: 18px 36px; border-radius: 100px; border: 1px solid #444; font-weight: 600; font-size: 16px; text-decoration: none; display: inline-block;">Free website check</a>
     </div>
     <div style="margin-top: 22px; font-size: 13px; color: var(--mute); letter-spacing: 1px;">or call <a href="tel:+447488286207" style="color: var(--accent); font-weight: 700;">07488 286207</a> · <a href="https://wa.me/447488286207" style="color: var(--accent); font-weight: 700;">WhatsApp me</a></div>
   </div>
@@ -774,11 +788,11 @@ section.compare { background: var(--ink-2); }
 <footer>
   <div class="footer-grid">
     <div class="footer-brand"><div class="logo"><span class="logo-dot"></span>AJH<span class="logo-suffix">/technology</span></div><p>Built locally in Suffolk. Websites, brand and video for small businesses — and the work that keeps them moving.</p></div>
-    <div class="footer-col"><h4>Services</h4><ul><li><a href="web.html">Web design</a></li><li><a href="websites-for-trade-contractors.html">Trade contractors</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="brand.html">Brand</a></li><li><a href="studio.html">Video &amp; studio</a></li><li><a href="services.html">All services</a></li></ul></div>
-    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="work.html">Approach</a></li><li><a href="recent-work.html">Recent work</a></li><li><a href="insights.html">Insights</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="/web">Web design</a></li><li><a href="/websites-for-trade-contractors">Trade contractors</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/brand">Brand</a></li><li><a href="/studio">Video &amp; studio</a></li><li><a href="/services">All services</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/work">Approach</a></li><li><a href="/recent-work">Recent work</a></li><li><a href="/insights">Insights</a></li><li><a href="/faq">FAQ</a></li><li><a href="/contact">Contact</a></li></ul></div>
     <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+447488286207" style="color: inherit;">07488 286207</a></li><li>The Office, Grange Farm</li><li>All Saints Road</li><li>Creeting St Mary, Suffolk</li><li>IP6 8NG</li></ul></div>
   </div>
-  <div class="footer-bottom"><div>© 2026 AJH Technology Limited. All rights reserved.</div><div><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="cookies.html">Cookies</a></div></div>
+  <div class="footer-bottom"><div>© 2026 AJH Technology Limited. All rights reserved.</div><div><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/cookies">Cookies</a></div></div>
 </footer>
 
 <script src="nav.js" defer></script>
