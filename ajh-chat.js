@@ -16,7 +16,7 @@
     {
       q: "What does AJH Technology do?",
       kw: ["what", "do", "about", "agency", "company", "ajh", "business", "service", "services"],
-      a: "AJH Technology is a one-person web design, brand and video business in Suffolk, run by Harlyn Palmer. It builds websites for small businesses on monthly plans, makes short-form and studio-style videos, and works as a monthly marketing partner for bigger clients. Registered in 2024, trading since 2026, based at Creeting St Mary.",
+      a: "AJH Technology is a one-person marketing business in Suffolk, run by Harlyn Palmer. It looks after websites, brand, social, video and reporting for small businesses on monthly plans, and works with clients across the UK. Registered in 2024, trading since 2026, based at Creeting St Mary.",
       links: [{ text: "About AJH", url: "/about" }, { text: "Services", url: "/services" }]
     },
     {
@@ -28,7 +28,7 @@
     {
       q: "How much does a website cost?",
       kw: ["how", "much", "cost", "price", "pricing", "expensive", "cheap", "budget", "package", "packages"],
-      a: "Three packages, all on a 12-month minimum, with the build, hosting and monthly changes included: Starter £250/month (nothing upfront), Business £500/month (nothing upfront), Bookings & Members quoted to your setup. Whole marketing partnerships are priced on what you need.",
+      a: "Three packages, all on a 12-month minimum, with the build, hosting and monthly changes included: Website £250/month (nothing upfront), Marketing partner £500/month (nothing upfront), Bookings & Members quoted to your setup. A full partnership, where AJH runs all your marketing, starts from £1,000/month.",
       links: [{ text: "Full pricing", url: "/pricing" }, { text: "Book a call", url: "/contact" }]
     },
     {
@@ -38,15 +38,15 @@
       links: [{ text: "Our approach", url: "/work" }]
     },
     {
-      q: "What is in the Starter package?",
+      q: "What is in the Website package?",
       kw: ["starter", "launch", "small", "basic", "entry", "single", "page", "75"],
-      a: "Starter is £250/month with nothing upfront (12-month minimum). One strong page or a small site, an enquiry form and your Google Maps listing set up. Then every month: up to 2 updates, a Google Maps post, a short note on visitors and enquiries, hosting and security. Example: Eastrada Facilities.",
+      a: "Website is £250/month with nothing upfront (12-month minimum). One strong page or a small site, an enquiry form and your Google Maps listing set up. Then every month: up to 2 updates, a Google Maps post, a short note on visitors and enquiries, hosting and security. Example: Eastrada Facilities.",
       links: [{ text: "Pricing", url: "/pricing" }, { text: "Eastrada case study", url: "/case-study-eastrada" }]
     },
     {
-      q: "What is in the Business package?",
+      q: "What is in the Marketing partner package?",
       kw: ["business", "grow", "middle", "popular", "growth", "sme", "175"],
-      a: "Business is £500/month with nothing upfront (12-month minimum). Everything in Starter plus a page for each service, a projects section and a brand refresh. Then every month: up to 5 updates, a finished job written up and added to the site, a ready-to-post social post, two Google Maps posts and a note on visitors and enquiries, with a review call every three months. Example: Wall2Wall Group.",
+      a: "Marketing partner is £500/month with nothing upfront (12-month minimum). Everything in Website plus a page for each service, a projects section and a brand refresh. Then every month: up to 5 updates, a finished job written up and added to the site, a ready-to-post social post, two Google Maps posts and a note on visitors and enquiries, with a review call every three months. Example: Wall2Wall Group.",
       links: [{ text: "Pricing", url: "/pricing" }, { text: "Wall2Wall case study", url: "/case-study-wall2wall" }]
     },
     {
@@ -58,7 +58,7 @@
     {
       q: "Do you do bigger, ongoing work?",
       kw: ["bespoke", "custom", "partnership", "partner", "marketing", "fractional", "enterprise", "retainer", "ongoing", "upstream", "totalix"],
-      a: "Yes. For clients who need a whole marketing function, AJH works as a monthly partner, priced on what's needed. Example: Upstream Works, where that meant a rebuilt website, a refreshed brand and a product launch film, all live on 14 October 2026.",
+      a: "Yes. For clients who want all their marketing run for them, AJH works as a full partner from £1,000/month, with the scope agreed in writing first. Example: Upstream Works, where that meant a rebuilt website, a refreshed brand and a product launch film, all live on 14 October 2026.",
       links: [{ text: "Upstream Works case study", url: "/case-study-upstream-works" }, { text: "Get in touch", url: "/contact" }]
     },
     {
@@ -76,7 +76,7 @@
     {
       q: "What areas do you serve?",
       kw: ["areas", "serve", "coverage", "region", "ipswich", "stowmarket", "bury", "sudbury", "woodbridge", "felixstowe", "diss", "norwich", "norfolk", "essex", "east", "anglia"],
-      a: "Mainly Suffolk — Ipswich, Stowmarket, Needham Market, Bury St Edmunds and the towns around them — and remote work anywhere in the UK.",
+      a: "Anywhere in the UK. AJH is based in Suffolk, near Ipswich, Stowmarket, Needham Market and Bury St Edmunds, and works with clients across the country by phone and video call.",
       links: [{ text: "Ipswich", url: "/web-design-ipswich" }, { text: "Stowmarket", url: "/web-design-stowmarket" }, { text: "Bury St Edmunds", url: "/web-design-bury-st-edmunds" }]
     },
     {
@@ -94,7 +94,7 @@
     {
       q: "How does AJH approach SEO?",
       kw: ["seo", "search", "google", "ranking", "indexing", "organic", "traffic"],
-      a: "Every site gets the basics done properly: clean page structure, page titles and descriptions, structured data, an XML sitemap and Google Search Console set up so you can see who's finding you. Business and Bookings & Members also get Google Business Profile set-up.",
+      a: "Every site gets the basics done properly: clean page structure, page titles and descriptions, structured data, an XML sitemap and Google Search Console set up so you can see who's finding you. Marketing partner and Bookings & Members also get Google Business Profile set-up.",
       links: [{ text: "AEO explained", url: "/insights-aeo-for-suffolk-businesses" }]
     },
     {
@@ -106,7 +106,7 @@
     {
       q: "What's included each month?",
       kw: ["ongoing", "management", "managed", "maintenance", "monthly", "after", "care", "included"],
-      a: "Every package's monthly fee covers the build, hosting, SSL, security updates and a set amount of changes each month: up to 2 updates on Starter, 5 on Business, 8 on Bookings & Members. Extra changes are £60/hour, quoted before any work starts.",
+      a: "Every package's monthly fee covers the build, hosting, SSL, security updates and a set amount of changes each month: up to 2 updates on Website, 5 on Marketing partner, 8 on Bookings & Members. Extra changes are £60/hour, quoted before any work starts.",
       links: [{ text: "Pricing", url: "/pricing" }]
     },
     {
@@ -118,7 +118,7 @@
     {
       q: "Do you offer brand identity work?",
       kw: ["brand", "branding", "identity", "logo", "colours", "colors", "typography", "visual", "design"],
-      a: "Yes. A brand refresh is included in the Business package, and a full identity can be quoted on its own. Examples: the Wall2Wall brand and the Upstream Works brand pack.",
+      a: "Yes. A brand refresh is included in the Marketing partner package, and a full identity can be quoted on its own. Examples: the Wall2Wall brand and the Upstream Works brand pack.",
       links: [{ text: "Brand service", url: "/brand" }, { text: "Wall2Wall case study", url: "/case-study-wall2wall" }]
     },
     {
