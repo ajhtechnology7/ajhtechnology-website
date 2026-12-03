@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="theme-color" content="#0A0A0A">
-<title>Services · Websites, Brand &amp; Video for Suffolk Businesses | AJH Technology</title>
-<meta name="description" content="Web design, brand identity, SEO/AEO, ongoing management and bespoke platform development — for Suffolk small businesses. Fixed packages plus a bespoke option.">
+<title>What I Do · Website, Brand, Social, Video &amp; Reporting | AJH Technology</title>
+<meta name="description" content="The five things AJH Technology looks after for small businesses: website, brand, social, video and reporting. One person, paid monthly, from £250 a month.">
 <link rel="canonical" href="https://ajhtechnology.digital/services">
 <meta property="og:image" content="https://ajhtechnology.digital/og-home.png">
 <meta property="og:type" content="website">
@@ -15,8 +15,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://ajhtechnology.digital/services">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Services · Websites, Brand &amp; Video for Suffolk Businesses | AJH Technology">
-<meta name="twitter:description" content="Web design, brand identity, SEO/AEO, ongoing management and bespoke platform development — for Suffolk small businesses. Fixed packages plus a bespoke option.">
+<meta name="twitter:title" content="What I Do · Website, Brand, Social, Video &amp; Reporting | AJH Technology">
+<meta name="twitter:description" content="The five things AJH Technology looks after for small businesses: website, brand, social, video and reporting. One person, paid monthly, from £250 a month.">
 <meta name="twitter:image" content="https://ajhtechnology.digital/og-home.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,51 +24,145 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="stylesheet" href="shared.css">
 <style>
-.service-row { padding: 90px 48px; border-bottom: 1px solid var(--border); }
-.service-row:nth-child(even) { background: var(--ink-2); }
-.service-row-inner { display: grid; grid-template-columns: 1fr 1.6fr; gap: 60px; align-items: start; }
-@media (max-width: 800px) { .service-row-inner { grid-template-columns: 1fr; } }
-.service-num { font-size: 96px; font-weight: 900; line-height: 0.9; letter-spacing: -4px; color: var(--accent); margin-bottom: 16px; }
-.service-tag { font-size: 12px; color: var(--mute); letter-spacing: 2px; text-transform: uppercase; font-weight: 700; }
-.service-h { font-size: 44px; font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; margin-bottom: 24px; }
-.service-h .hl { color: var(--accent); }
-.service-body { font-size: 16px; color: #CCC; line-height: 1.65; margin-bottom: 28px; max-width: 640px; }
-.service-deliverables { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 32px; max-width: 640px; }
-.deliverable { background: var(--ink); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; font-size: 13px; color: #DDD; }
-.deliverable strong { color: var(--accent); }
-.service-price { font-size: 14px; color: var(--mute); margin-bottom: 24px; }
-.service-price strong { color: var(--paper); font-size: 18px; }
+/* ============ HOMEPAGE v2 · one idea per section ============ */
+body { padding-bottom: 0; }
+.v2 { padding: 128px 48px; }
+.v2-in { max-width: 1200px; margin: 0 auto; }
+.v2 p { font-size: 18px; line-height: 1.6; }
+.v2 h2 { font-size: clamp(34px, 4.2vw, 54px); font-weight: 900; letter-spacing: -1.6px; line-height: 1.04; max-width: 760px; }
+.v2 a:focus-visible, .v2 summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.v2-paper a:focus-visible, .v2-lime a:focus-visible { outline-color: var(--ink); }
+.v2-link { font-weight: 700; border-bottom: 2px solid currentColor; padding-bottom: 2px; }
+
+/* --- hero --- */
+.v2-hero { padding-top: 104px; padding-bottom: 120px; }
+.v2-hero .v2-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.v2-hero h1 { font-size: clamp(42px, 5.2vw, 72px); line-height: 1; letter-spacing: -2.4px; margin-bottom: 28px; max-width: 11.5em; }
+.v2-hero h1 .serif { letter-spacing: -1px; }
+.v2-hero .lead { font-size: 20px; line-height: 1.55; color: #C9C9C4; max-width: 30em; margin-bottom: 36px; }
+.v2-hero .actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.v2-hero .v2-link { color: var(--paper); font-size: 16px; }
+.v2-shot { border: 1px solid #2a2a2a; border-radius: 14px; overflow: hidden; background: #141414; display: block; }
+.v2-shot .bar { display: flex; align-items: center; gap: 6px; padding: 11px 14px; border-bottom: 1px solid #2a2a2a; }
+.v2-shot .bar i { width: 9px; height: 9px; border-radius: 50%; background: #3a3a3a; display: block; }
+.v2-shot .bar em { font-style: normal; font-size: 12px; color: #8A8A85; margin-left: 10px; }
+.v2-shot img { display: block; width: 100%; height: auto; }
+.v2-cap { font-size: 14px !important; color: #8A8A85; margin-top: 14px; }
+
+/* --- proof (paper) --- */
+.v2-paper { background: var(--paper); color: var(--ink); }
+.v2-proof .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 64px; }
+.case-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; }
+.case-panel { position: relative; background: var(--paper); margin: -84px 64px 0 0; padding: 30px 32px 0 0; border-top-right-radius: 18px; }
+.v2-proof .who { font-size: 15px; color: #6b6b66; margin-bottom: 16px; }
+.v2-proof .who strong { color: var(--ink); font-weight: 700; }
+.v2-proof .say { font-size: clamp(22px, 2.3vw, 29px) !important; line-height: 1.3 !important; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 20px; }
+.v2-proof .does { color: #4a4a46; margin-bottom: 22px; }
+.v2-proof .also { margin-top: 64px; padding-top: 28px; border-top: 1px solid #dcdcd6; color: #4a4a46; }
+
+/* --- what I look after --- */
+.v2-look .intro { color: #C9C9C4; max-width: 34em; margin-top: 22px; }
+.v2-rows { margin-top: 56px; border-top: 1px solid #262626; }
+.v2-row { display: grid; grid-template-columns: 260px 1fr; gap: 32px; align-items: baseline; padding: 30px 0; border-bottom: 1px solid #262626; }
+.v2-row h3 { font-size: 28px; font-weight: 800; letter-spacing: -0.8px; }
+.v2-row p { color: #C9C9C4; max-width: 34em; }
+.v2-note { color: #8A8A85; margin-top: 28px; font-size: 16px !important; }
+.v2-note a { color: var(--paper); }
+
+/* --- how it works (paper) --- */
+.v2-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; margin-top: 64px; list-style: none; }
+.v2-steps .n { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 64px; line-height: 1; margin-bottom: 18px; display: block; }
+.v2-steps h3 { font-size: 24px; letter-spacing: -0.6px; margin-bottom: 10px; }
+.v2-steps p { color: #4a4a46; }
+
+/* --- packages --- */
+.v2-packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 60px; }
+.v2-pack { border: 1px solid #2a2a2a; border-radius: 20px; padding: 36px 32px; display: flex; flex-direction: column; }
+.v2-pack.main { border-color: var(--accent); }
+.v2-pack h3 { font-size: 22px; letter-spacing: -0.4px; margin-bottom: 18px; }
+.v2-pack .price { font-size: 44px; font-weight: 900; letter-spacing: -1.8px; line-height: 1; }
+.v2-pack .price small { font-size: 15px; font-weight: 500; letter-spacing: 0; color: #8A8A85; margin-left: 6px; }
+.v2-pack .from { font-size: 14px; color: #8A8A85; display: block; margin-bottom: 4px; height: 18px; }
+.v2-pack .line { color: #C9C9C4; margin: 18px 0 22px; min-height: 3.2em; }
+.v2-pack ul { list-style: none; border-top: 1px solid #262626; padding-top: 20px; }
+.v2-pack li { font-size: 16px; line-height: 1.5; color: #C9C9C4; padding: 6px 0 6px 22px; position: relative; }
+.v2-pack li::before { content: ''; position: absolute; left: 0; top: 15px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.v2-terms { margin-top: 36px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.v2-terms p { color: #8A8A85; font-size: 16px; }
+.v2-terms .v2-link { color: var(--paper); }
+
+/* --- about --- */
+.v2-about { padding-top: 0; }
+.v2-about .v2-in { display: grid; grid-template-columns: 320px 1fr; gap: 72px; align-items: center; border-top: 1px solid #262626; padding-top: 128px; }
+.v2-about img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 14%; border-radius: 16px; display: block; }
+.v2-about p { color: #C9C9C4; max-width: 32em; margin-top: 22px; }
+.v2-about .v2-link { color: var(--paper); display: inline-block; margin-top: 28px; }
+
+/* --- questions --- */
+.v2-faq { padding-top: 0; }
+.v2-faq details { border-top: 1px solid #262626; }
+.v2-faq details:last-of-type { border-bottom: 1px solid #262626; }
+.v2-faq summary { cursor: pointer; list-style: none; padding: 24px 40px 24px 0; font-size: 20px; font-weight: 700; letter-spacing: -0.3px; position: relative; }
+.v2-faq summary::-webkit-details-marker { display: none; }
+.v2-faq summary::after { content: '+'; position: absolute; right: 4px; top: 20px; font-size: 24px; font-weight: 500; color: var(--accent); }
+.v2-faq details[open] summary::after { content: '–'; }
+.v2-faq details p { color: #C9C9C4; max-width: 40em; padding: 0 0 26px; }
+.v2-faq details a { color: var(--paper); border-bottom: 1px solid #555; }
+.v2-faq h2 { margin-bottom: 40px; }
+
+/* --- closing band --- */
+.v2-lime { background: var(--accent); color: var(--ink); }
+.v2-lime h2 { max-width: 14em; }
+.v2-lime p { max-width: 30em; margin: 22px 0 36px; color: #1f2600; }
+.v2-lime .actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.v2-lime .go { background: var(--ink); color: var(--paper); padding: 18px 30px; border-radius: 999px; font-weight: 700; font-size: 16px; display: inline-block; }
+.v2-lime .v2-link { font-size: 16px; }
+
+@media (max-width: 960px) {
+  .v2 { padding: 88px 28px; }
+  .v2-hero { padding-top: 64px; padding-bottom: 80px; }
+  .v2-hero .v2-in { grid-template-columns: 1fr; gap: 48px; }
+  .v2-proof .pair { grid-template-columns: 1fr; gap: 56px; }
+  .case-panel { margin: -56px 36px 0 0; padding: 24px 24px 0 0; }
+  .v2-steps { grid-template-columns: 1fr; gap: 44px; }
+  .v2-packs { grid-template-columns: 1fr; }
+  .v2-pack .line { min-height: 0; }
+  .v2-about { padding-top: 0; }
+  .v2-about .v2-in { grid-template-columns: 1fr; gap: 40px; padding-top: 88px; }
+  .v2-about img { max-width: 280px; }
+  .v2-faq { padding-top: 0; }
+}
+@media (max-width: 640px) {
+  .v2 { padding: 72px 22px; }
+  .v2-hero { padding-top: 48px; padding-bottom: 64px; }
+  .v2-hero h1 { letter-spacing: -1.6px; }
+  .v2-hero .lead, .v2 p { font-size: 17px; }
+  .v2-row { grid-template-columns: 1fr; gap: 8px; padding: 24px 0; }
+  .v2-row h3 { font-size: 24px; }
+  .v2-about, .v2-faq { padding-top: 0; }
+  .v2-about .v2-in { padding-top: 72px; }
+}
+
+/* --- What I do page --- */
+.wid-head { padding-top: 96px; padding-bottom: 88px; }
+.wid-head h1 { font-size: clamp(42px, 5.2vw, 72px); line-height: 1; letter-spacing: -2.4px; max-width: 12em; margin-bottom: 28px; }
+.wid-head .lead { font-size: 20px; line-height: 1.55; color: #C9C9C4; max-width: 32em; }
+.wid-jump { display: flex; gap: 12px 28px; flex-wrap: wrap; margin-top: 40px; }
+.wid-jump a { font-size: 16px; font-weight: 700; color: var(--paper); border-bottom: 2px solid #3a3a3a; padding-bottom: 3px; }
+.wid-jump a:hover { border-color: var(--accent); }
+.wid { padding-top: 0; padding-bottom: 0; }
+.wid .v2-in { display: grid; grid-template-columns: 340px 1fr; gap: 72px; padding: 96px 0; border-top: 1px solid #262626; }
+.wid h2 { font-size: clamp(34px, 4vw, 52px); }
+.wid .incl { font-size: 15px !important; color: #8A8A85; margin-top: 18px; max-width: 18em; }
+.wid .what { font-size: clamp(21px, 2.1vw, 26px) !important; line-height: 1.35 !important; font-weight: 600; letter-spacing: -0.3px; max-width: 26em; }
+.wid ul { list-style: none; margin: 30px 0 30px; }
+.wid li { font-size: 18px; line-height: 1.5; color: #C9C9C4; padding: 9px 0 9px 26px; position: relative; max-width: 32em; }
+.wid li::before { content: ''; position: absolute; left: 0; top: 19px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.wid .price { color: #8A8A85; font-size: 16px !important; margin-bottom: 26px; }
+.wid .v2-link { color: var(--paper); }
+@media (max-width: 960px) { .wid-head { padding-top: 64px; padding-bottom: 64px; } .wid .v2-in { grid-template-columns: 1fr; gap: 26px; padding: 72px 0; } .wid .incl { max-width: none; } }
+@media (max-width: 640px) { .wid .v2-in { padding: 60px 0; } .wid li { font-size: 17px; } }
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://ajhtechnology.digital/#business",
-  "name": "AJH Technology",
-  "url": "https://ajhtechnology.digital",
-  "telephone": "+44-7488-286207",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "The Office, Grange Farm, All Saints Road",
-    "addressLocality": "Creeting St Mary",
-    "addressRegion": "Suffolk",
-    "postalCode": "IP6 8NG",
-    "addressCountry": "GB"
-  },
-  "areaServed": ["Ipswich","Stowmarket","Bury St Edmunds","Sudbury","Woodbridge","Felixstowe","Diss","Needham Market"],
-  "priceRange": "££"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajhtechnology.digital/"},
-    {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://ajhtechnology.digital/services"}
-  ]
-}
-</script>
 </head>
 <body>
 
@@ -86,105 +180,132 @@
   </div>
 </nav>
 
-<div class="page-header">
-  <div class="breadcrumb"><span class="accent">AJH</span> / Services</div>
-  <h1>Websites, brand and video. <span class="hl serif">One person doing all three.</span></h1>
-  <p class="sub">Use one or all three. Every job starts with the scope and the price agreed in writing — and if you need all of it every month, that's a partnership.</p>
-  <div class="cta-row">
-    <a href="/contact" class="btn-primary">Get a price <span class="arrow">→</span></a>
-    <a href="#web" class="btn-secondary">Explore services</a>
-  </div>
-</div>
-
-<!-- WEB (now first) -->
-<div class="service-row" id="web">
-  <div class="service-row-inner">
-    <div>
-      <div class="service-num">01</div>
-      <div class="service-tag">SERVICE / WEB DESIGN</div>
+<section class="v2 wid-head">
+  <div class="v2-in">
+    <h1>Five jobs. <span class="hl serif">One person.</span></h1>
+    <p class="lead">Use one part or all of it. The price and what's included are agreed in writing before anything starts.</p>
+    <div class="wid-jump">
+      <a href="#website">Website</a>
+      <a href="#brand">Brand</a>
+      <a href="#social">Social</a>
+      <a href="#video">Video</a>
+      <a href="#reporting">Reporting</a>
     </div>
-    <div>
-      <h2 class="service-h">Websites that <span class="hl serif">sell.</span></h2>
-      <p class="service-body">A brochure site is a digital business card. A good website gets people to pick up the phone. I build the second kind: quick to load, designed for phones first, focused on the next step you want a visitor to take, and set up so Google and AI assistants can understand your business.</p>
-      <div class="service-deliverables">
-        <div class="deliverable"><strong>→</strong> Sized to what your business needs</div>
-        <div class="deliverable"><strong>→</strong> Mobile-first responsive build</div>
-        <div class="deliverable"><strong>→</strong> Found on Google and by AI assistants</div>
-        <div class="deliverable"><strong>→</strong> Booking / enquiry flow</div>
-        <div class="deliverable"><strong>→</strong> Analytics + tracking setup</div>
-        <div class="deliverable"><strong>→</strong> Ongoing care + change requests</div>
-      </div>
-      <p class="service-price">From <strong>£250/month</strong> with nothing upfront · 12-month minimum · or a <a href="/pricing#partnership" style="color: var(--accent); border-bottom: 1px solid var(--accent);">partnership</a></p>
-      <a href="/pricing" class="btn-primary">See prices <span class="arrow">→</span></a>
-    </div>
-  </div>
-</div>
-
-<!-- BRAND -->
-<div class="service-row" id="brand">
-  <div class="service-row-inner">
-    <div>
-      <div class="service-num">02</div>
-      <div class="service-tag">SERVICE / BRAND</div>
-    </div>
-    <div>
-      <h2 class="service-h">Brand that <span class="hl serif">earns trust.</span></h2>
-      <p class="service-body">Your brand is the first thing a customer sees. I put together an identity — logo, colours, type and tone — that looks right on a van, a website and an invoice. Examples: the Wall2Wall brand, and the Upstream Works brand pack.</p>
-      <div class="service-deliverables">
-        <div class="deliverable"><strong>→</strong> Brand strategy &amp; positioning</div>
-        <div class="deliverable"><strong>→</strong> Logo &amp; identity system</div>
-        <div class="deliverable"><strong>→</strong> Colour, typography, voice</div>
-        <div class="deliverable"><strong>→</strong> Brand guidelines (PDF)</div>
-        <div class="deliverable"><strong>→</strong> Business cards &amp; stationery</div>
-        <div class="deliverable"><strong>→</strong> Social templates (Canva-ready)</div>
-      </div>
-      <p class="service-price">A brand refresh is <strong>included in the Marketing partner package</strong> · a full identity on its own is quoted up front</p>
-      <a href="/brand" class="btn-primary">See the brand service <span class="arrow">→</span></a>
-    </div>
-  </div>
-</div>
-
-<!-- VIDEO -->
-<div class="service-row" id="video">
-  <div class="service-row-inner">
-    <div>
-      <div class="service-num">03</div>
-      <div class="service-tag">SERVICE / VIDEO &amp; STUDIO</div>
-    </div>
-    <div>
-      <h2 class="service-h">Video that's <span class="hl serif">ready to post.</span></h2>
-      <p class="service-body">Short videos for social, and talking-to-camera films for launches and announcements. I can film and edit it, or edit footage you've filmed yourself, and you get finished files with captions. Examples: the Totalix launch film (filmed and edited), and the Upstream Works × Endava Day in the Life (edited from the client's own footage).</p>
-      <div class="service-deliverables">
-        <div class="deliverable"><strong>→</strong> Short-form for LinkedIn, Instagram, TikTok</div>
-        <div class="deliverable"><strong>→</strong> Studio-style talking-to-camera films</div>
-        <div class="deliverable"><strong>→</strong> Script support</div>
-        <div class="deliverable"><strong>→</strong> Editing, titles and captions</div>
-        <div class="deliverable"><strong>→</strong> Files sized for each platform</div>
-        <div class="deliverable"><strong>→</strong> Monthly video plans</div>
-      </div>
-      <p class="service-price">Short-form from <strong>£300</strong> · studio film from <strong>£750</strong> · monthly from <strong>£400</strong> · editing only from <strong>£150</strong></p>
-      <a href="/studio" class="btn-primary">See the video service <span class="arrow">→</span></a>
-    </div>
-  </div>
-</div>
-
-<!-- PRICING CTA -->
-<section>
-  <div class="cta-block cta-block-accent">
-    <h3>Rather pay monthly? <span class="serif">Websites from £250 a month, nothing upfront.</span></h3>
-    <a href="/pricing" class="btn-secondary">See prices →</a>
   </div>
 </section>
 
-<!-- FINAL -->
-<section class="final">
-  <div class="final-content">
-    <div class="eyebrow">Not sure where to start?</div>
-    <h2 class="final-h">A 20-minute call <span class="hl serif">will tell you.</span></h2>
-    <p class="final-sub">I'll listen, ask the right questions, and tell you honestly what's worth doing — and what isn't.</p>
-    <div class="cta-row">
-      <a href="/contact" class="btn-primary">Get a price <span class="arrow">→</span></a>
-      <a href="/audit" class="btn-secondary">Free website check</a>
+<section class="v2 wid" id="website">
+  <div class="v2-in">
+    <div>
+      <h2>Website</h2>
+      <p class="incl">On every package.</p>
+    </div>
+    <div>
+      <p class="what">A site built by hand around one job: getting the right people to get in touch.</p>
+      <ul>
+        <li>Designed for phones first</li>
+        <li>Written so Google and AI assistants can tell what you do and where</li>
+        <li>An enquiry form that comes straight to your inbox</li>
+        <li>Hosted, kept secure and updated every month</li>
+      </ul>
+      <a href="/web" class="v2-link">More on websites</a>
+    </div>
+  </div>
+</section>
+
+<section class="v2 wid" id="brand">
+  <div class="v2-in">
+    <div>
+      <h2>Brand</h2>
+      <p class="incl">A refresh comes with Marketing partner. A full identity is quoted first.</p>
+    </div>
+    <div>
+      <p class="what">A logo, colours and type that look right on a van, a website and an invoice.</p>
+      <ul>
+        <li>Logo and identity</li>
+        <li>Brand guidelines you can hand to a signwriter or printer</li>
+        <li>Business cards and stationery</li>
+        <li>Social templates</li>
+      </ul>
+      <a href="/brand" class="v2-link">More on brand</a>
+    </div>
+  </div>
+</section>
+
+<section class="v2 wid" id="social">
+  <div class="v2-in">
+    <div>
+      <h2>Social</h2>
+      <p class="incl">On Marketing partner and Full partnership.</p>
+    </div>
+    <div>
+      <p class="what">Posts made from your real work, so your pages look as busy as you are.</p>
+      <ul>
+        <li>A finished job written up for your site each month</li>
+        <li>A ready-to-post social post to go with it</li>
+        <li>On a full partnership, written and posted for you</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="v2 wid" id="video">
+  <div class="v2-in">
+    <div>
+      <h2>Video</h2>
+      <p class="incl">Quoted on its own, or part of a Full partnership.</p>
+    </div>
+    <div>
+      <p class="what">Short videos for social, and talking-to-camera films for launches and announcements.</p>
+      <ul>
+        <li>Filmed and edited by me, or edited from footage you've shot</li>
+        <li>Titles and captions included</li>
+        <li>Files sized for each platform</li>
+      </ul>
+      <p class="price">Short-form from £300. Studio film from £750. Editing only from £150.</p>
+      <a href="/studio" class="v2-link">More on video</a>
+    </div>
+  </div>
+</section>
+
+<section class="v2 wid" id="reporting">
+  <div class="v2-in">
+    <div>
+      <h2>Reporting</h2>
+      <p class="incl">A monthly note on every package.</p>
+    </div>
+    <div>
+      <p class="what">A plain note each month, so you can see what the marketing is doing.</p>
+      <ul>
+        <li>How many people visited</li>
+        <li>How many got in touch, and where they came from</li>
+        <li>A review call every three months on Marketing partner</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="v2 v2-paper">
+  <div class="v2-in">
+    <h2>Three ways to work with me.</h2>
+    <ol class="v2-steps" style="list-style: none;">
+      <li><h3>Website</h3><p>£250 a month. A site that's built for you and kept right.</p></li>
+      <li><h3>Marketing partner</h3><p>£500 a month. Your site, your brand and marketing done every month.</p></li>
+      <li><h3>Full partnership</h3><p>From £1,000 a month. All your marketing, run for you.</p></li>
+    </ol>
+    <p style="margin-top: 48px;"><a href="/pricing" class="v2-link">See everything in each package</a></p>
+  </div>
+</section>
+
+<section class="v2 v2-lime">
+  <div class="v2-in">
+    <h2>Tell me what isn't working.</h2>
+    <p>A call costs nothing. If I'm not the right fit, I'll say so.</p>
+    <div class="actions">
+      <a href="/contact" class="go">Get in touch</a>
+      <a href="tel:+447488286207" class="v2-link">07488 286207</a>
+      <a href="https://wa.me/447488286207" class="v2-link">WhatsApp</a>
+      <a href="/audit" class="v2-link">Free website check</a>
     </div>
   </div>
 </section>
@@ -199,13 +320,6 @@
   <div class="footer-bottom"><div>© 2026 AJH Technology Limited. All rights reserved.</div><div><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/cookies">Cookies</a></div></div>
 </footer>
 
-<div class="sticky-cta">
-  <span class="sticky-cta-dot"></span>
-  <span class="sticky-cta-text"><strong>Free 20-min strategy call</strong> · Book a slot in 60 seconds</span>
-  <span class="sticky-cta-mobile">Book a 20-min call</span>
-  <a href="/contact" class="sticky-cta-btn">Get a price →</a>
-</div>
-
-<script src="nav.js" defer></script>
+<script src="/nav.js" defer></script>
 </body>
 </html>

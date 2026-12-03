@@ -262,7 +262,9 @@ body { padding-bottom: 0; }
 
 /* --- proof (paper) --- */
 .v2-paper { background: var(--paper); color: var(--ink); }
-.v2-proof .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 64px; }
+.v2-proof .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 64px; }
+.case-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; }
+.case-panel { position: relative; background: var(--paper); margin: -84px 64px 0 0; padding: 30px 32px 0 0; border-top-right-radius: 18px; }
 .v2-proof .who { font-size: 15px; color: #6b6b66; margin-bottom: 16px; }
 .v2-proof .who strong { color: var(--ink); font-weight: 700; }
 .v2-proof .say { font-size: clamp(22px, 2.3vw, 29px) !important; line-height: 1.3 !important; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 20px; }
@@ -332,6 +334,7 @@ body { padding-bottom: 0; }
   .v2-hero { padding-top: 64px; padding-bottom: 80px; }
   .v2-hero .v2-in { grid-template-columns: 1fr; gap: 48px; }
   .v2-proof .pair { grid-template-columns: 1fr; gap: 56px; }
+  .case-panel { margin: -56px 36px 0 0; padding: 24px 24px 0 0; }
   .v2-steps { grid-template-columns: 1fr; gap: 44px; }
   .v2-packs { grid-template-columns: 1fr; }
   .v2-pack .line { min-height: 0; }
@@ -394,17 +397,23 @@ body { padding-bottom: 0; }
   <div class="v2-in">
     <h2>What it's done for two clients.</h2>
     <div class="pair">
-      <div>
-        <p class="who"><strong>Wall2Wall Group</strong>, plastering contractor, Stowmarket</p>
-        <p class="say">They'd never had an enquiry through their old website. Since the rebuild, they've won their biggest contract to date.</p>
-        <p class="does">I look after their website, brand, social posts and video.</p>
-        <a href="/case-study-wall2wall" class="v2-link">Read the Wall2Wall story</a>
+      <div class="case">
+        <a class="case-img" href="/case-study-wall2wall" aria-label="Wall2Wall Group case study"><img src="/w2w-hero.jpg" width="1400" height="1050" alt="A rendered house finished by Wall2Wall Group" loading="lazy"></a>
+        <div class="case-panel">
+          <p class="who"><strong>Wall2Wall Group</strong>, plastering contractor, Stowmarket</p>
+          <p class="say">They'd never had an enquiry through their old website. Since the rebuild, they've won their biggest contract to date.</p>
+          <p class="does">I look after their website, brand, social posts and video.</p>
+          <a href="/case-study-wall2wall" class="v2-link">Read the Wall2Wall story</a>
+        </div>
       </div>
-      <div>
-        <p class="who"><strong>Upstream Works</strong>, contact-centre software</p>
-        <p class="say">A new website, a refreshed brand and a launch film, all live on the same day.</p>
-        <p class="does">I've worked with their team on a fractional basis since September 2026.</p>
-        <a href="/case-study-upstream-works" class="v2-link">Read the Upstream story</a>
+      <div class="case">
+        <a class="case-img" href="/case-study-upstream-works" aria-label="Upstream Works case study"><img src="/uw-site-home.jpg" width="1280" height="722" alt="The upstreamworks.com homepage, rebuilt by AJH Technology" loading="lazy" style="object-position: top left;"></a>
+        <div class="case-panel">
+          <p class="who"><strong>Upstream Works</strong>, contact-centre software</p>
+          <p class="say">A new website, a refreshed brand and a launch film, all live on the same day.</p>
+          <p class="does">I've worked with their team on a fractional basis since September 2026.</p>
+          <a href="/case-study-upstream-works" class="v2-link">Read the Upstream story</a>
+        </div>
       </div>
     </div>
     <p class="also">Also <a href="/case-study-needham-market-fc" class="v2-link">Needham Market FC</a> and <a href="/case-study-eastrada" class="v2-link">Eastrada Facilities</a>.</p>
