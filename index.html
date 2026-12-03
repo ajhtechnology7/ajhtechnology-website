@@ -121,7 +121,7 @@
           {
             "@type": "Offer",
             "name": "Bookings & Members",
-            "description": "A website with custom systems such as booking requests or accounts, with hosting and monthly changes included. Quoted to the project, 12-month minimum.",
+            "description": "A website with custom systems such as booking requests or accounts, with hosting and monthly changes included. From £750 a month, with a fixed price agreed in writing first. 12-month minimum.",
             "priceCurrency": "GBP",
             "url": "https://ajhtechnology.digital/pricing"
           },
@@ -204,7 +204,7 @@
           "name": "What does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. A full partnership starts from £1,000 a month."
+            "text": "Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. A full partnership starts from £1,500 a month."
           }
         },
         {
@@ -262,12 +262,12 @@ body { padding-bottom: 0; }
 
 /* --- proof (paper) --- */
 .v2-paper { background: var(--paper); color: var(--ink); }
-.v2-proof .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 64px; }
-.case-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; }
+.v2-proof .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 80px 48px; margin-top: 64px; }
+.case-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 18px; border: 1px solid #dcdcd6; }
 .case-panel { position: relative; background: var(--paper); margin: -84px 64px 0 0; padding: 30px 32px 0 0; border-top-right-radius: 18px; }
 .v2-proof .who { font-size: 15px; color: #6b6b66; margin-bottom: 16px; }
 .v2-proof .who strong { color: var(--ink); font-weight: 700; }
-.v2-proof .say { font-size: clamp(22px, 2.3vw, 29px) !important; line-height: 1.3 !important; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 20px; }
+.v2-proof .say { font-size: clamp(21px, 2vw, 26px) !important; line-height: 1.3 !important; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 20px; }
 .v2-proof .does { color: #4a4a46; margin-bottom: 22px; }
 .v2-proof .also { margin-top: 64px; padding-top: 28px; border-top: 1px solid #dcdcd6; color: #4a4a46; }
 
@@ -298,9 +298,23 @@ body { padding-bottom: 0; }
 .v2-pack ul { list-style: none; border-top: 1px solid #262626; padding-top: 20px; }
 .v2-pack li { font-size: 16px; line-height: 1.5; color: #C9C9C4; padding: 6px 0 6px 22px; position: relative; }
 .v2-pack li::before { content: ''; position: absolute; left: 0; top: 15px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.v2-portal .intro { max-width: 34em; margin-top: 22px; color: #3a3a36; }
+.v2-portal .tierline { margin-top: 18px; font-size: 17px !important; color: #3a3a36; max-width: 38em; }
+.v2-portal .tierline strong { color: var(--ink); }
+.v2-portal figure { margin: 0; }
+.v2-portal figure img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid #dcdcd6; box-shadow: 0 20px 44px rgba(10,10,10,0.08); }
+.v2-portal .big { margin-top: 60px; }
+.v2-portal .split { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: center; margin-top: 40px; }
+.v2-portal .feat { list-style: none; }
+.v2-portal .feat li { padding: 20px 0; border-top: 1px solid #dcdcd6; }
+.v2-portal .feat li:first-child { border-top: 0; padding-top: 0; }
+.v2-portal .feat h3 { font-size: 20px; letter-spacing: -0.3px; margin-bottom: 6px; }
+.v2-portal .feat p { font-size: 17px; color: #3a3a36; }
+.v2-portal .eg { font-size: 14px !important; color: #6b6b66; margin-top: 36px; }
 .v2-terms { margin-top: 36px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
 .v2-terms p { color: #8A8A85; font-size: 16px; }
 .v2-terms .v2-link { color: var(--paper); }
+.v2-local { color: #8A8A85; font-size: 16px !important; margin-top: 12px; }
 
 /* --- about --- */
 .v2-about { padding-top: 0; }
@@ -338,6 +352,8 @@ body { padding-bottom: 0; }
   .v2-steps { grid-template-columns: 1fr; gap: 44px; }
   .v2-packs { grid-template-columns: 1fr; }
   .v2-pack .line { min-height: 0; }
+  .v2-portal .split { grid-template-columns: 1fr; gap: 36px; }
+  .v2-portal .big { margin-top: 44px; }
   .v2-about { padding-top: 0; }
   .v2-about .v2-in { grid-template-columns: 1fr; gap: 40px; padding-top: 88px; }
   .v2-about img { max-width: 280px; }
@@ -395,10 +411,10 @@ body { padding-bottom: 0; }
 <!-- 2 · PROOF -->
 <section class="v2 v2-paper v2-proof">
   <div class="v2-in">
-    <h2>What it's done for two clients.</h2>
+    <h2>What it's done for clients.</h2>
     <div class="pair">
       <div class="case">
-        <a class="case-img" href="/case-study-wall2wall" aria-label="Wall2Wall Group case study"><img src="/w2w-hero.jpg" width="1400" height="1050" alt="A rendered house finished by Wall2Wall Group" loading="lazy"></a>
+        <a class="case-img" href="/case-study-wall2wall" aria-label="Wall2Wall Group case study"><img src="/w2w-site-home.jpg" width="1440" height="812" alt="The wall2wallplastering.co.uk homepage, built by AJH Technology" loading="lazy"></a>
         <div class="case-panel">
           <p class="who"><strong>Wall2Wall Group</strong>, plastering contractor, Stowmarket</p>
           <p class="say">They'd never had an enquiry through their old website. Since the rebuild, they've won their biggest contract to date.</p>
@@ -407,7 +423,7 @@ body { padding-bottom: 0; }
         </div>
       </div>
       <div class="case">
-        <a class="case-img" href="/case-study-upstream-works" aria-label="Upstream Works case study"><img src="/uw-site-home.jpg" width="1280" height="722" alt="The upstreamworks.com homepage, rebuilt by AJH Technology" loading="lazy" style="object-position: top left;"></a>
+        <a class="case-img" href="/case-study-upstream-works" aria-label="Upstream Works case study"><img src="/uw-site-home.jpg" width="1440" height="812" alt="The upstreamworks.com homepage, rebuilt by AJH Technology" loading="lazy"></a>
         <div class="case-panel">
           <p class="who"><strong>Upstream Works</strong>, contact-centre software</p>
           <p class="say">A new website, a refreshed brand and a launch film, all live on the same day.</p>
@@ -415,8 +431,25 @@ body { padding-bottom: 0; }
           <a href="/case-study-upstream-works" class="v2-link">Read the Upstream story</a>
         </div>
       </div>
+      <div class="case">
+        <a class="case-img" href="/case-study-needham-market-fc" aria-label="Needham Market FC case study"><img src="/nmfc-site-home.jpg" width="1440" height="812" alt="The needhammarketfc.co.uk homepage, built by AJH Technology" loading="lazy"></a>
+        <div class="case-panel">
+          <p class="who"><strong>Needham Market FC</strong>, football club, Suffolk</p>
+          <p class="say">A century-old football club, with a website to match.</p>
+          <p class="does">Club website, brand refresh and an online booking system for the pitch and venue.</p>
+          <a href="/case-study-needham-market-fc" class="v2-link">Read the Needham Market story</a>
+        </div>
+      </div>
+      <div class="case">
+        <a class="case-img" href="/case-study-eastrada" aria-label="Eastrada Facilities case study"><img src="/eastrada-site-home.jpg" width="1440" height="812" alt="The eastrada.co.uk homepage, built by AJH Technology" loading="lazy"></a>
+        <div class="case-panel">
+          <p class="who"><strong>Eastrada Facilities</strong>, commercial cleaning, Mendlesham</p>
+          <p class="say">One page that does the selling for a facilities contractor.</p>
+          <p class="does">Built around their accreditations, real team photos and before-and-after results.</p>
+          <a href="/case-study-eastrada" class="v2-link">Read the Eastrada story</a>
+        </div>
+      </div>
     </div>
-    <p class="also">Also <a href="/case-study-needham-market-fc" class="v2-link">Needham Market FC</a> and <a href="/case-study-eastrada" class="v2-link">Eastrada Facilities</a>.</p>
   </div>
 </section>
 
@@ -459,7 +492,7 @@ body { padding-bottom: 0; }
         <div class="price">£250<small>a month</small></div>
         <p class="line">A site that's built for you and kept right.</p>
         <ul>
-          <li>Site built, hosted and secure</li>
+          <li>A site of up to 5 pages, built, hosted and secure</li>
           <li>Up to 2 updates a month</li>
           <li>A Google Maps post and visitor note each month</li>
         </ul>
@@ -471,15 +504,16 @@ body { padding-bottom: 0; }
         <p class="line">Your site, your brand and marketing done every month.</p>
         <ul>
           <li>Everything in Website</li>
-          <li>Brand refresh</li>
-          <li>A finished job written up and a social post each month</li>
+          <li>Brand refresh and brand pack</li>
+          <li>Your own dashboard and client portal</li>
+          <li>A finished job written up and up to 8 social posts a month</li>
           <li>Review call every three months</li>
         </ul>
       </div>
       <div class="v2-pack">
         <h3>Full partnership</h3>
         <span class="from">From</span>
-        <div class="price">£1,000<small>a month</small></div>
+        <div class="price">£1,500<small>a month</small></div>
         <p class="line">All your marketing, run for you.</p>
         <ul>
           <li>Everything in Marketing partner</li>
@@ -492,6 +526,26 @@ body { padding-bottom: 0; }
       <p>Nothing upfront on Website and Marketing partner. 12-month minimum.</p>
       <a href="/pricing" class="v2-link">See everything in each package</a>
     </div>
+    <p class="v2-local">Nearby? We can meet in person, and I'll come to you. Further away, we talk by phone or video.</p>
+  </div>
+</section>
+
+<!-- 5b · PORTAL -->
+<section class="v2 v2-paper v2-portal" id="portal">
+  <div class="v2-in">
+    <h2>Your own dashboard and client portal.</h2>
+    <p class="intro">Send photos straight from a job, see every post before it goes out, and check what your website is bringing in. One login, any time.</p>
+    <p class="tierline"><strong>Included with Marketing partner (£500 a month) and Full partnership.</strong> Not part of the Website package.</p>
+    <figure class="big"><img src="/portal-dashboard.jpg" width="1600" height="875" alt="Results page of a client portal built by AJH Technology, showing example website visits and enquiries" loading="lazy"></figure>
+    <div class="split">
+      <figure><img src="/portal-social.jpg" width="1600" height="875" alt="Social planner page of a client portal built by AJH Technology, showing example planned posts" loading="lazy"></figure>
+      <ul class="feat">
+        <li><h3>Jobs</h3><p>A folder for every job. Upload photos and videos from your phone, on site.</p></li>
+        <li><h3>Social planner</h3><p>Every post planned ahead, for you to check before it goes out.</p></li>
+        <li><h3>Results</h3><p>Visits, enquiries, your Google listing and everything I've done that month.</p></li>
+      </ul>
+    </div>
+    <p class="eg">This is the portal I built for Wall2Wall Group, shown here with an example business and example figures.</p>
   </div>
 </section>
 
@@ -518,7 +572,7 @@ body { padding-bottom: 0; }
     </details>
     <details>
       <summary>What does it cost?</summary>
-      <p>Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. A full partnership starts from £1,000 a month. <a href="/pricing">Full prices</a>.</p>
+      <p>Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. A full partnership starts from £1,500 a month. <a href="/pricing">Full prices</a>.</p>
     </details>
     <details>
       <summary>Do I own the website?</summary>

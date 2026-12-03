@@ -28,7 +28,7 @@
     {
       q: "How much does a website cost?",
       kw: ["how", "much", "cost", "price", "pricing", "expensive", "cheap", "budget", "package", "packages"],
-      a: "Three packages, all on a 12-month minimum, with the build, hosting and monthly changes included: Website £250/month (nothing upfront), Marketing partner £500/month (nothing upfront), Bookings & Members quoted to your setup. A full partnership, where AJH runs all your marketing, starts from £1,000/month.",
+      a: "Three packages, all on a 12-month minimum, with the build, hosting and monthly changes included: Website £250/month (nothing upfront), Marketing partner £500/month (nothing upfront), Bookings & Members from £750/month. A full partnership, where AJH runs all your marketing, starts from £1,500/month.",
       links: [{ text: "Full pricing", url: "/pricing" }, { text: "Book a call", url: "/contact" }]
     },
     {
@@ -40,25 +40,31 @@
     {
       q: "What is in the Website package?",
       kw: ["starter", "launch", "small", "basic", "entry", "single", "page", "75"],
-      a: "Website is £250/month with nothing upfront (12-month minimum). One strong page or a small site, an enquiry form and your Google Maps listing set up. Then every month: up to 2 updates, a Google Maps post, a short note on visitors and enquiries, hosting and security. Example: Eastrada Facilities.",
+      a: "Website is £250/month with nothing upfront (12-month minimum). A site of up to 5 pages, an enquiry form and your Google Maps listing set up with a review link. Then every month: up to 2 updates, a Google Maps post, a short note on visitors and enquiries, hosting and security. Example: Eastrada Facilities.",
       links: [{ text: "Pricing", url: "/pricing" }, { text: "Eastrada case study", url: "/case-study-eastrada" }]
     },
     {
       q: "What is in the Marketing partner package?",
       kw: ["business", "grow", "middle", "popular", "growth", "sme", "175"],
-      a: "Marketing partner is £500/month with nothing upfront (12-month minimum). Everything in Website plus a page for each service, a projects section and a brand refresh. Then every month: up to 5 updates, a finished job written up and added to the site, a ready-to-post social post, two Google Maps posts and a note on visitors and enquiries, with a review call every three months. Example: Wall2Wall Group.",
+      a: "Marketing partner is £500/month with nothing upfront (12-month minimum). Everything in Website plus a page for each service, a projects section, a brand refresh and brand pack. Then every month: up to 5 updates, a finished job written up and added to the site, up to 8 social posts, two Google Maps posts, replies to your Google reviews and a note on visitors and enquiries, with a review call every three months, plus your own dashboard and client portal. Example: Wall2Wall Group.",
       links: [{ text: "Pricing", url: "/pricing" }, { text: "Wall2Wall case study", url: "/case-study-wall2wall" }]
+    },
+    {
+      q: "Do I get a dashboard or client portal?",
+      kw: ["dashboard", "portal", "login", "results", "stats", "upload", "photos", "planner"],
+      a: "Yes, on Marketing partner (£500 a month) and Full partnership. You get a private login where you can send photos from a job, see every planned social post before it goes out, and check your results: visits, enquiries and what I've done that month. It isn't part of the Website package (£250 a month), where you get a short monthly note instead.",
+      links: [{ text: "See the portal", url: "/pricing#portal" }]
     },
     {
       q: "What is in the Bookings & Members package?",
       kw: ["bookings", "members", "venue", "club", "platform", "flagship", "full", "premium", "big", "booking", "system", "accounts", "350", "300"],
-      a: "Bookings & Members is quoted to your setup (12-month minimum). For venues, clubs and hire businesses: an online booking calendar with live availability, customer accounts, a booking dashboard and links to your ticket or shop provider. Fixed price in writing before anything starts. Example: Needham Market FC.",
+      a: "Bookings & Members starts from £750/month (12-month minimum): Marketing partner plus your booking system. For venues, clubs and hire businesses: an online booking calendar with live availability, customer accounts, a booking dashboard and links to your ticket or shop provider. Fixed price in writing before anything starts. Example: Needham Market FC.",
       links: [{ text: "Pricing", url: "/pricing" }, { text: "Needham FC case study", url: "/case-study-needham-market-fc" }]
     },
     {
       q: "Do you do bigger, ongoing work?",
       kw: ["bespoke", "custom", "partnership", "partner", "marketing", "fractional", "enterprise", "retainer", "ongoing", "upstream", "totalix"],
-      a: "Yes. For clients who want all their marketing run for them, AJH works as a full partner from £1,000/month, with the scope agreed in writing first. Example: Upstream Works, where that meant a rebuilt website, a refreshed brand and a product launch film, all live on 14 October 2026.",
+      a: "Yes. For clients who want all their marketing run for them, AJH works as a full partner from £1,500/month, with the scope agreed in writing first. Example: Upstream Works, where that meant a rebuilt website, a refreshed brand and a product launch film, all live on 14 October 2026.",
       links: [{ text: "Upstream Works case study", url: "/case-study-upstream-works" }, { text: "Get in touch", url: "/contact" }]
     },
     {
