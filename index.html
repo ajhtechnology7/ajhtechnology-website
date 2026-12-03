@@ -232,6 +232,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script>(function(d){try{if(!sessionStorage.getItem('ajh-intro')){sessionStorage.setItem('ajh-intro','1');d.classList.add('ajh-intro')}}catch(e){}if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('js-anim')})(document.documentElement)</script>
 <link rel="stylesheet" href="shared.css">
 
 <style>
@@ -258,12 +259,26 @@ body { padding-bottom: 0; }
 .v2-shot .bar i { width: 9px; height: 9px; border-radius: 50%; background: #3a3a3a; display: block; }
 .v2-shot .bar em { font-style: normal; font-size: 12px; color: #8A8A85; margin-left: 10px; }
 .v2-shot img { display: block; width: 100%; height: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  .ajh-intro .v2-hero h1, .ajh-intro .v2-hero .lead, .ajh-intro .v2-hero .actions, .ajh-intro .v2-hero .v2-shot { animation: v2-settle 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .ajh-intro .v2-hero .lead { animation-delay: 0.07s; }
+  .ajh-intro .v2-hero .actions { animation-delay: 0.14s; }
+  .ajh-intro .v2-hero .v2-shot { animation-delay: 0.1s; }
+}
+@keyframes v2-settle { from { transform: translateY(22px); } }
 .v2-cap { font-size: 14px !important; color: #8A8A85; margin-top: 14px; }
 
 /* --- proof (paper) --- */
 .v2-paper { background: var(--paper); color: var(--ink); }
 .v2-proof .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 80px 48px; margin-top: 64px; }
-.case-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 18px; border: 1px solid #dcdcd6; }
+.case-img { display: block; aspect-ratio: 1440 / 812; overflow: hidden; border-radius: 18px; border: 1px solid #dcdcd6; background: #ecece6; }
+.case-img img { display: block; width: 100%; height: auto; transition: transform 1.1s cubic-bezier(0.3, 0, 0.3, 1); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .case-img.tall:hover img, .case-img.tall:focus-visible img { transform: translateY(-69.9%); transition-duration: 9s; }
+}
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  .case.in .case-img.tall img { transform: translateY(-40%); transition-duration: 7s; }
+}
 .case-panel { position: relative; background: var(--paper); margin: -84px 64px 0 0; padding: 30px 32px 0 0; border-top-right-radius: 18px; }
 .v2-proof .who { font-size: 15px; color: #6b6b66; margin-bottom: 16px; }
 .v2-proof .who strong { color: var(--ink); font-weight: 700; }
@@ -304,6 +319,14 @@ body { padding-bottom: 0; }
 .v2-portal figure { margin: 0; }
 .v2-portal figure img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid #dcdcd6; box-shadow: 0 20px 44px rgba(10,10,10,0.08); }
 .v2-portal .big { margin-top: 60px; }
+.v2-portal .dash { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid #dcdcd6; box-shadow: 0 20px 44px rgba(10,10,10,0.08); }
+.dash .dbar, .dash .dfill { transform-box: fill-box; transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.dash .dbar { transform-origin: 50% 100%; }
+.dash .dfill { transform-origin: 0 50%; }
+.dash .dval { transition: opacity 0.4s ease-out; }
+.js-anim .dash:not(.in) .dbar { transform: scaleY(0); }
+.js-anim .dash:not(.in) .dfill { transform: scaleX(0); }
+.js-anim .dash:not(.in) .dval { opacity: 0; }
 .v2-portal .split { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: center; margin-top: 40px; }
 .v2-portal .feat { list-style: none; }
 .v2-portal .feat li { padding: 20px 0; border-top: 1px solid #dcdcd6; }
@@ -337,6 +360,11 @@ body { padding-bottom: 0; }
 
 /* --- closing band --- */
 .v2-lime { background: var(--accent); color: var(--ink); }
+.js-anim .v2-lime { background: transparent; position: relative; }
+.js-anim .v2-lime::before { content: ''; position: absolute; inset: 0; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.js-anim .v2-lime.in::before { transform: scaleX(1); }
+.js-anim .v2-lime .v2-in { position: relative; opacity: 0; transition: opacity 0.4s 0.35s ease-out; }
+.js-anim .v2-lime.in .v2-in { opacity: 1; }
 .v2-lime h2 { max-width: 14em; }
 .v2-lime p { max-width: 30em; margin: 22px 0 36px; color: #1f2600; }
 .v2-lime .actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
@@ -374,7 +402,7 @@ body { padding-bottom: 0; }
 <body>
 
 <nav class="nav">
-  <a href="/" class="logo"><span class="logo-dot"></span>AJH<span class="logo-suffix">/technology</span></a>
+  <a href="/" class="logo"><span class="logo-ajh">AJH</span><span class="logo-rule"></span><span class="logo-tech">Technology</span></a>
   <div class="nav-links">
     <a href="/recent-work">Work</a>
     <a href="/services">What I do</a>
@@ -414,7 +442,7 @@ body { padding-bottom: 0; }
     <h2>What it's done for clients.</h2>
     <div class="pair">
       <div class="case">
-        <a class="case-img" href="/case-study-wall2wall" aria-label="Wall2Wall Group case study"><img src="/w2w-site-home.jpg" width="1440" height="812" alt="The wall2wallplastering.co.uk homepage, built by AJH Technology" loading="lazy"></a>
+        <a class="case-img" href="/case-study-wall2wall" aria-label="Wall2Wall Group case study"><img src="/w2w-site-home.jpg" data-tall="/w2w-site-scroll.webp" width="1440" height="812" alt="The wall2wallplastering.co.uk homepage, built by AJH Technology" loading="lazy"></a>
         <div class="case-panel">
           <p class="who"><strong>Wall2Wall Group</strong>, plastering contractor, Stowmarket</p>
           <p class="say">They'd never had an enquiry through their old website. Since the rebuild, they've won their biggest contract to date.</p>
@@ -423,7 +451,7 @@ body { padding-bottom: 0; }
         </div>
       </div>
       <div class="case">
-        <a class="case-img" href="/case-study-upstream-works" aria-label="Upstream Works case study"><img src="/uw-site-home.jpg" width="1440" height="812" alt="The upstreamworks.com homepage, rebuilt by AJH Technology" loading="lazy"></a>
+        <a class="case-img" href="/case-study-upstream-works" aria-label="Upstream Works case study"><img src="/uw-site-home.jpg" data-tall="/uw-site-scroll.webp" width="1440" height="812" alt="The upstreamworks.com homepage, rebuilt by AJH Technology" loading="lazy"></a>
         <div class="case-panel">
           <p class="who"><strong>Upstream Works</strong>, contact-centre software</p>
           <p class="say">A new website, a refreshed brand and a launch film, all live on the same day.</p>
@@ -432,7 +460,7 @@ body { padding-bottom: 0; }
         </div>
       </div>
       <div class="case">
-        <a class="case-img" href="/case-study-needham-market-fc" aria-label="Needham Market FC case study"><img src="/nmfc-site-home.jpg" width="1440" height="812" alt="The needhammarketfc.co.uk homepage, built by AJH Technology" loading="lazy"></a>
+        <a class="case-img" href="/case-study-needham-market-fc" aria-label="Needham Market FC case study"><img src="/nmfc-site-home.jpg" data-tall="/nmfc-site-scroll.webp" width="1440" height="812" alt="The needhammarketfc.co.uk homepage, built by AJH Technology" loading="lazy"></a>
         <div class="case-panel">
           <p class="who"><strong>Needham Market FC</strong>, football club, Suffolk</p>
           <p class="say">A century-old football club, with a website to match.</p>
@@ -441,7 +469,7 @@ body { padding-bottom: 0; }
         </div>
       </div>
       <div class="case">
-        <a class="case-img" href="/case-study-eastrada" aria-label="Eastrada Facilities case study"><img src="/eastrada-site-home.jpg" width="1440" height="812" alt="The eastrada.co.uk homepage, built by AJH Technology" loading="lazy"></a>
+        <a class="case-img" href="/case-study-eastrada" aria-label="Eastrada Facilities case study"><img src="/eastrada-site-home.jpg" data-tall="/eastrada-site-scroll.webp" width="1440" height="812" alt="The eastrada.co.uk homepage, built by AJH Technology" loading="lazy"></a>
         <div class="case-panel">
           <p class="who"><strong>Eastrada Facilities</strong>, commercial cleaning, Mendlesham</p>
           <p class="say">One page that does the selling for a facilities contractor.</p>
@@ -536,7 +564,7 @@ body { padding-bottom: 0; }
     <h2>Your own dashboard and client portal.</h2>
     <p class="intro">Send photos straight from a job, see every post before it goes out, and check what your website is bringing in. One login, any time.</p>
     <p class="tierline"><strong>Included with Marketing partner (£500 a month) and Full partnership.</strong> Not part of the Website package.</p>
-    <figure class="big"><img src="/portal-dashboard.jpg" width="1600" height="875" alt="Results page of a client portal built by AJH Technology, showing example website visits and enquiries" loading="lazy"></figure>
+    <figure class="big"><svg class="dash" viewBox="0 0 1280 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Results page of a client portal built by AJH Technology, showing example website visits and enquiries" font-family="Inter, sans-serif"><rect width="1280" height="700" fill="#F1F6FA"/><rect width="1280" height="62" fill="#123A5E"/><rect x="104" y="16" width="30" height="30" rx="8" fill="#2A8FDB"/><text x="119" y="37" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">O</text><text x="146" y="29" font-size="16" font-weight="800" fill="#fff" letter-spacing=".3">OAKFIELD BUILDERS</text><text x="146" y="45" font-size="10.5" font-weight="500" fill="#9fc0dc" letter-spacing="2.4">PORTAL</text><text x="400" y="36" font-size="14.5" font-weight="600" fill="#fff">Jobs</text><text x="470" y="36" font-size="14.5" font-weight="600" fill="#fff">New uploads</text><text x="596" y="36" font-size="14.5" font-weight="600" fill="#fff">Social</text><text x="676" y="36" font-size="14.5" font-weight="600" fill="#fff">Documents</text><rect x="777" y="14" width="84" height="34" rx="8" fill="#fff" fill-opacity=".16"/><text x="792" y="36" font-size="14.5" font-weight="600" fill="#fff">Results</text><rect x="916" y="17" width="126" height="28" rx="14" fill="#FFF3C9" stroke="#EBD58A"/><text x="979" y="35.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#7a5a00">Example figures</text><text x="1134" y="36" text-anchor="end" font-size="14" fill="#dbe7f2">Sam Carter</text><circle cx="1160" cy="31" r="16" fill="#2A8FDB"/><text x="1160" y="35.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">SC</text><text x="104" y="112" font-size="25" font-weight="800" fill="#123A5E" letter-spacing="-.3">Results</text><text x="104" y="136" font-size="14" fill="#5b6f82">What AJH Technology has done for Oakfield Builders, how the website is performing, and what's coming next.</text><rect x="104.5" y="158.5" width="255" height="117" rx="14" fill="#fff" stroke="#DCE6EE"/><text class="dnum" data-n="5200" x="126" y="210" font-size="38" font-weight="800" fill="#123A5E" letter-spacing="-1">5,200</text><text x="126" y="236" font-size="14" fill="#33475b">website page views</text><text x="126" y="256" font-size="12.5" fill="#6d8194">since June</text><rect x="376.5" y="158.5" width="255" height="117" rx="14" fill="#fff" stroke="#DCE6EE"/><text class="dnum" data-n="38" x="398" y="210" font-size="38" font-weight="800" fill="#123A5E" letter-spacing="-1">38</text><text x="398" y="236" font-size="14" fill="#33475b">enquiries from the website</text><text x="398" y="256" font-size="12.5" fill="#6d8194">since June</text><rect x="648.5" y="158.5" width="255" height="117" rx="14" fill="#fff" stroke="#DCE6EE"/><text class="dnum" data-n="91" x="670" y="210" font-size="38" font-weight="800" fill="#123A5E" letter-spacing="-1">91</text><text x="670" y="236" font-size="14" fill="#33475b">website score out of 100</text><text x="670" y="256" font-size="12.5" fill="#6d8194">up from 64</text><rect x="920.5" y="158.5" width="255" height="117" rx="14" fill="#fff" stroke="#DCE6EE"/><text class="dnum" data-n="52" x="942" y="210" font-size="38" font-weight="800" fill="#123A5E" letter-spacing="-1">52</text><text x="942" y="236" font-size="14" fill="#33475b">things done by AJH</text><text x="942" y="256" font-size="12.5" fill="#6d8194">since June</text><rect x="104.5" y="292.5" width="572" height="352" rx="14" fill="#fff" stroke="#DCE6EE"/><rect x="693.5" y="292.5" width="482" height="352" rx="14" fill="#fff" stroke="#DCE6EE"/><text x="128" y="328" font-size="16.5" font-weight="800" fill="#123A5E">Website visits by month</text><text x="128" y="350" font-size="13" fill="#6d8194">Page views counted on the website.</text><rect x="128" y="596" width="524" height="1" fill="#DCE6EE"/><path class="dbar" style="transition-delay:0ms" d="M136,596 v-62 a6,6 0 0 1 6,-6 h38 a6,6 0 0 1 6,6 v62 z" fill="#1C6DB5"/><text class="dval" style="transition-delay:500ms" x="161.0" y="519" text-anchor="middle" font-size="12.5" font-weight="600" fill="#123A5E">410</text><text x="161.0" y="617" text-anchor="middle" font-size="12.5" fill="#5b6f82">Jun</text><path class="dbar" style="transition-delay:70ms" d="M212,596 v-121 a6,6 0 0 1 6,-6 h38 a6,6 0 0 1 6,6 v121 z" fill="#1C6DB5"/><text class="dval" style="transition-delay:570ms" x="237.0" y="460" text-anchor="middle" font-size="12.5" font-weight="600" fill="#123A5E">760</text><text x="237.0" y="617" text-anchor="middle" font-size="12.5" fill="#5b6f82">Jul</text><path class="dbar" style="transition-delay:140ms" d="M288,596 v-157 a6,6 0 0 1 6,-6 h38 a6,6 0 0 1 6,6 v157 z" fill="#1C6DB5"/><text class="dval" style="transition-delay:640ms" x="313.0" y="424" text-anchor="middle" font-size="12.5" font-weight="600" fill="#123A5E">980</text><text x="313.0" y="617" text-anchor="middle" font-size="12.5" fill="#5b6f82">Aug</text><path class="dbar" style="transition-delay:210ms" d="M364,596 v-181 a6,6 0 0 1 6,-6 h38 a6,6 0 0 1 6,6 v181 z" fill="#1C6DB5"/><text class="dval" style="transition-delay:710ms" x="389.0" y="400" text-anchor="middle" font-size="12.5" font-weight="600" fill="#123A5E">1,120</text><text x="389.0" y="617" text-anchor="middle" font-size="12.5" fill="#5b6f82">Sept</text><path class="dbar" style="transition-delay:280ms" d="M440,596 v-142 a6,6 0 0 1 6,-6 h38 a6,6 0 0 1 6,6 v142 z" fill="#1C6DB5"/><text class="dval" style="transition-delay:780ms" x="465.0" y="439" text-anchor="middle" font-size="12.5" font-weight="600" fill="#123A5E">890</text><text x="465.0" y="617" text-anchor="middle" font-size="12.5" fill="#5b6f82">Oct</text><path class="dbar" style="transition-delay:350ms" d="M516,596 v-167 a6,6 0 0 1 6,-6 h38 a6,6 0 0 1 6,6 v167 z" fill="#1C6DB5"/><text class="dval" style="transition-delay:850ms" x="541.0" y="414" text-anchor="middle" font-size="12.5" font-weight="600" fill="#123A5E">1,040</text><text x="541.0" y="617" text-anchor="middle" font-size="12.5" fill="#5b6f82">Nov</text><path class="dbar" style="transition-delay:420ms" d="M592,596 v-14 a6,6 0 0 1 6,-6 h38 a6,6 0 0 1 6,6 v14 z" fill="#b9d3ea"/><text x="617.0" y="617" text-anchor="middle" font-size="12.5" fill="#5b6f82">Dec</text><text x="717" y="328" font-size="16.5" font-weight="800" fill="#123A5E">Where visitors come from</text><text x="717" y="350" font-size="13" fill="#6d8194">Share of visits, June to November.</text><text x="717" y="388" font-size="14" fill="#33475b">Google search</text><text x="1152" y="388" text-anchor="end" font-size="14" font-weight="700" fill="#123A5E">41%</text><rect x="717" y="398" width="435" height="7" rx="3.5" fill="#E3ECF4"/><rect class="dfill" style="transition-delay:200ms" x="717" y="398" width="435" height="7" rx="3.5" fill="#1C6DB5"/><text x="717" y="438" font-size="14" fill="#33475b">Typed in or bookmarked</text><text x="1152" y="438" text-anchor="end" font-size="14" font-weight="700" fill="#123A5E">33%</text><rect x="717" y="448" width="435" height="7" rx="3.5" fill="#E3ECF4"/><rect class="dfill" style="transition-delay:290ms" x="717" y="448" width="350" height="7" rx="3.5" fill="#1C6DB5"/><text x="717" y="488" font-size="14" fill="#33475b">Social media</text><text x="1152" y="488" text-anchor="end" font-size="14" font-weight="700" fill="#123A5E">19%</text><rect x="717" y="498" width="435" height="7" rx="3.5" fill="#E3ECF4"/><rect class="dfill" style="transition-delay:380ms" x="717" y="498" width="202" height="7" rx="3.5" fill="#1C6DB5"/><text x="717" y="538" font-size="14" fill="#33475b">Links from other sites</text><text x="1152" y="538" text-anchor="end" font-size="14" font-weight="700" fill="#123A5E">5%</text><rect x="717" y="548" width="435" height="7" rx="3.5" fill="#E3ECF4"/><rect class="dfill" style="transition-delay:470ms" x="717" y="548" width="53" height="7" rx="3.5" fill="#1C6DB5"/><text x="717" y="588" font-size="14" fill="#33475b">AI assistants (e.g. ChatGPT)</text><text x="1152" y="588" text-anchor="end" font-size="14" font-weight="700" fill="#123A5E">2%</text><rect x="717" y="598" width="435" height="7" rx="3.5" fill="#E3ECF4"/><rect class="dfill" style="transition-delay:560ms" x="717" y="598" width="21" height="7" rx="3.5" fill="#1C6DB5"/></svg></figure>
     <div class="split">
       <figure><img src="/portal-social.jpg" width="1600" height="875" alt="Social planner page of a client portal built by AJH Technology, showing example planned posts" loading="lazy"></figure>
       <ul class="feat">
@@ -601,7 +629,7 @@ body { padding-bottom: 0; }
 
 <footer>
   <div class="footer-grid">
-    <div class="footer-brand"><div class="logo"><span class="logo-dot"></span>AJH<span class="logo-suffix">/technology</span></div><p>Marketing for small businesses, run by one person. Based in Suffolk, working across the UK.</p></div>
+    <div class="footer-brand"><div class="logo"><span class="logo-ajh">AJH</span><span class="logo-rule"></span><span class="logo-tech">Technology</span></div><p>Marketing for small businesses, run by one person. Based in Suffolk, working across the UK.</p></div>
     <div class="footer-col"><h4>What I do</h4><ul><li><a href="/services">Overview</a></li><li><a href="/web">Web design</a></li><li><a href="/brand">Brand</a></li><li><a href="/studio">Video</a></li><li><a href="/websites-for-trade-contractors">Trade contractors</a></li><li><a href="/pricing">Pricing</a></li></ul></div>
     <div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/recent-work">Work</a></li><li><a href="/work">Approach</a></li><li><a href="/insights">Insights</a></li><li><a href="/faq">FAQ</a></li><li><a href="/contact">Contact</a></li></ul></div>
     <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+447488286207" style="color: inherit;">07488 286207</a></li><li>The Office, Grange Farm</li><li>All Saints Road</li><li>Creeting St Mary, IP6 8NG</li></ul></div>
@@ -609,6 +637,19 @@ body { padding-bottom: 0; }
   <div class="footer-bottom"><div>© 2026 AJH Technology Limited. All rights reserved.</div><div><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/cookies">Cookies</a></div></div>
 </footer>
 
+<script>
+(function(){
+  var d=document.documentElement; if(!d.classList.contains('js-anim')) return;
+  function count(el){var n=+el.getAttribute('data-n'),t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/900,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e).toLocaleString('en-GB');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+  var once=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');once.unobserve(e.target);if(e.target.classList.contains('dash'))[].forEach.call(e.target.querySelectorAll('.dnum'),count)})},{threshold:0.3});
+  [].forEach.call(document.querySelectorAll('.dash, .v2-lime'),function(el){once.observe(el)});
+  var proof=document.querySelector('.v2-proof');
+  var armed=false;
+  function arm(){if(armed||!proof)return;armed=true;var pre=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;pre.disconnect();[].forEach.call(proof.querySelectorAll('img[data-tall]'),function(img){var t=new Image();t.onload=function(){img.src=t.src;img.removeAttribute('width');img.removeAttribute('height');img.parentNode.classList.add('tall')};t.src=img.getAttribute('data-tall')})},{rootMargin:'200px'});pre.observe(proof)}
+  ['scroll','pointermove','touchstart','keydown'].forEach(function(ev){addEventListener(ev,arm,{once:true,passive:true})});
+  if(matchMedia('(hover: none)').matches){var card=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('in',e.isIntersecting)})},{threshold:0.75});[].forEach.call(document.querySelectorAll('.v2-proof .case'),function(el){card.observe(el)})}
+})();
+</script>
 <script src="/nav.js" defer></script>
 </body>
 </html>
