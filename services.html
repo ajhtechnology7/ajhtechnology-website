@@ -72,6 +72,9 @@ body { padding-bottom: 0; }
 
 /* --- how it works (paper) --- */
 .v2-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; margin-top: 64px; list-style: none; }
+.v2-steps.four { grid-template-columns: repeat(4, 1fr); gap: 40px; }
+@media (max-width: 1100px) { .v2-steps.four { grid-template-columns: repeat(2, 1fr); gap: 44px; } }
+@media (max-width: 640px) { .v2-steps.four { grid-template-columns: 1fr; } }
 .v2-steps .n { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 64px; line-height: 1; margin-bottom: 18px; display: block; }
 .v2-steps h3 { font-size: 24px; letter-spacing: -0.6px; margin-bottom: 10px; }
 .v2-steps p { color: #4a4a46; }
@@ -291,10 +294,11 @@ body { padding-bottom: 0; }
 
 <section class="v2 v2-paper">
   <div class="v2-in">
-    <h2>Three ways to work with me.</h2>
-    <ol class="v2-steps" style="list-style: none;">
+    <h2>Four ways to work with me.</h2>
+    <ol class="v2-steps four" style="list-style: none;">
       <li><h3>Website</h3><p>£250 a month. A site that's built for you and kept right.</p></li>
       <li><h3>Marketing partner</h3><p>£500 a month. Your site, your brand and marketing done every month.</p></li>
+      <li><h3>Bookings &amp; Members</h3><p>From £750 a month. For venues and clubs that take bookings.</p></li>
       <li><h3>Full partnership</h3><p>From £1,500 a month. All your marketing, run for you.</p></li>
     </ol>
     <p style="margin-top: 48px;"><a href="/pricing" class="v2-link">See everything in each package</a></p>

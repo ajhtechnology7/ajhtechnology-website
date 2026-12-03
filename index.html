@@ -204,7 +204,7 @@
           "name": "What does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. A full partnership starts from £1,500 a month."
+            "text": "Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. Bookings & Members, for venues and clubs, starts from £750 a month. A full partnership starts from £1,500 a month."
           }
         },
         {
@@ -302,11 +302,12 @@ body { padding-bottom: 0; }
 .v2-steps p { color: #4a4a46; }
 
 /* --- packages --- */
-.v2-packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 60px; }
-.v2-pack { border: 1px solid #2a2a2a; border-radius: 20px; padding: 36px 32px; display: flex; flex-direction: column; }
+.v2-packs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 60px; }
+@media (max-width: 1180px) { .v2-packs { grid-template-columns: repeat(2, 1fr); } }
+.v2-pack { border: 1px solid #2a2a2a; border-radius: 20px; padding: 32px 26px; display: flex; flex-direction: column; }
 .v2-pack.main { border-color: var(--accent); }
 .v2-pack h3 { font-size: 22px; letter-spacing: -0.4px; margin-bottom: 18px; }
-.v2-pack .price { font-size: 44px; font-weight: 900; letter-spacing: -1.8px; line-height: 1; }
+.v2-pack .price { font-size: 40px; font-weight: 900; letter-spacing: -1.8px; line-height: 1; }
 .v2-pack .price small { font-size: 15px; font-weight: 500; letter-spacing: 0; color: #8A8A85; margin-left: 6px; }
 .v2-pack .from { font-size: 14px; color: #8A8A85; display: block; margin-bottom: 4px; height: 18px; }
 .v2-pack .line { color: #C9C9C4; margin: 18px 0 22px; min-height: 3.2em; }
@@ -512,7 +513,7 @@ body { padding-bottom: 0; }
 <!-- 5 · PACKAGES -->
 <section class="v2">
   <div class="v2-in">
-    <h2>Three ways to work with me.</h2>
+    <h2>Four ways to work with me.</h2>
     <div class="v2-packs">
       <div class="v2-pack">
         <h3>Website</h3>
@@ -536,6 +537,17 @@ body { padding-bottom: 0; }
           <li>Your own dashboard and client portal</li>
           <li>A finished job written up and up to 8 social posts a month</li>
           <li>Review call every three months</li>
+        </ul>
+      </div>
+      <div class="v2-pack">
+        <h3>Bookings &amp; Members</h3>
+        <span class="from">From</span>
+        <div class="price">£750<small>a month</small></div>
+        <p class="line">For venues and clubs that take bookings.</p>
+        <ul>
+          <li>Everything in Marketing partner</li>
+          <li>Online booking calendar with live availability</li>
+          <li>Customer accounts and a booking dashboard</li>
         </ul>
       </div>
       <div class="v2-pack">
@@ -600,7 +612,7 @@ body { padding-bottom: 0; }
     </details>
     <details>
       <summary>What does it cost?</summary>
-      <p>Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. A full partnership starts from £1,500 a month. <a href="/pricing">Full prices</a>.</p>
+      <p>Website is £250 a month and Marketing partner is £500 a month, both with nothing upfront on a 12-month minimum. Bookings &amp; Members, for venues and clubs, starts from £750 a month. A full partnership starts from £1,500 a month. <a href="/pricing">Full prices</a>.</p>
     </details>
     <details>
       <summary>Do I own the website?</summary>
